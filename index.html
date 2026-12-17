@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12101d">
+<title>Radar Cultural — Guarulhos e Grande São Paulo</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header class="topo">
+  <div>
+    <h1>Radar Cultural</h1>
+    <p id="subtitulo">Guarulhos e Grande São Paulo · atualizado em <span id="data-atualizacao">—</span></p>
+  </div>
+  <button id="btn-atualizar" class="btn-primario" type="button">Atualizar agora</button>
+</header>
+
+<main id="conteudo">
+  <section id="aba-inicio" class="aba ativa" aria-label="Início"></section>
+  <section id="aba-explorar" class="aba" aria-label="Explorar"></section>
+  <section id="aba-seguindo" class="aba" aria-label="Seguindo"></section>
+  <section id="aba-agenda" class="aba" aria-label="Agenda"></section>
+  <section id="aba-config" class="aba" aria-label="Configurações"></section>
+</main>
+
+<nav class="navegacao" aria-label="Navegação principal">
+  <button data-aba="inicio" class="ativo" type="button"><span>◎</span>Início</button>
+  <button data-aba="explorar" type="button"><span>⌕</span>Explorar</button>
+  <button data-aba="seguindo" type="button"><span>★</span>Seguindo</button>
+  <button data-aba="agenda" type="button"><span>▦</span>Agenda</button>
+  <button data-aba="config" type="button"><span>⚙</span>Config</button>
+</nav>
+
+<div id="aviso" role="status" aria-live="polite"></div>
+
+<script src="core.js"></script>
+<script src="seed.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
