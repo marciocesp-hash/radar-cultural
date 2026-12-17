@@ -1,8 +1,17 @@
-# Radar Cultural — v1.0
+# Radar Cultural — v1.1 (candidata)
 
 Central cultural pessoal para descobrir, monitorar e organizar eventos em
 Guarulhos e na Grande São Paulo. Mobile-first, tema escuro, português brasileiro,
 sem conta, sem custo e sem depender do computador pessoal.
+
+## Mudanças na v1.1
+
+- Um cartão por grupo de apresentações; expandir para ver cada data, preço, local, fonte e link individual.
+- Cada sessão continua com ID, classificação na agenda, feedback e exportação ICS próprios. Eventos de vários dias mostram início e fim.
+- A página inicial não repete o mesmo grupo entre seções; na aba Explorar todos os resultados filtrados continuam disponíveis.
+- Deduplicação conservadora por instante, local, cidade, título e duração; IDs alternativos preservados. A base e o seed mantêm o esquema original.
+- O Muse pode continuar atualizando a base usando o mesmo formato. O agrupamento é uma camada de apresentação, não uma alteração em massa dos registros.
+- Consulte [notas e validação da v1.1](docs/v1.1.md). Esta versão é candidata até autorização de publicação.
 
 ## Como usar (do mais simples ao mais completo)
 

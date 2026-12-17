@@ -79,3 +79,11 @@ details{background:var(--superficie);border:1px solid var(--borda);border-radius
 summary{cursor:pointer;font-weight:600}
 table{width:100%;border-collapse:collapse;font-size:.9rem}
 th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--borda);vertical-align:top}
+
+/* v1.1 — grupo visual; cada sessão mantém seus próprios controles. */
+.grupo-evento{min-width:0}
+.grupo-evento .sessoes{margin:0;padding:8px 0;border:0;background:transparent}
+.grupo-evento summary{cursor:pointer;color:var(--destaque2);font-weight:650}
+.lista-sessoes{display:grid;gap:10px;margin-top:12px}
+.cartao.sessao{padding:10px;background:var(--superficie);gap:8px;min-width:0;overflow-wrap:anywhere}
+.sessao .acoes select{max-width:100%}

@@ -20,37 +20,106 @@
     return 2 * R * Math.asin(Math.sqrt(s));
   }
 
-  /* Chave de deduplicação: título normalizado (sem sufixos de venda) + data + cidade.
-     Dois registros da mesma apresentação vindos de fontes distintas colidem aqui. */
-  function dedupeKey(ev) {
-    var core = String(ev.title || '').split(/[|\u2014\u2013]/)[0];
-    var title = normalize(core)
-      .replace(/\b(pre venda|venda geral|ingressos|show)\b/g, ' ')
-      .replace(/\s+/g, ' ').trim();
-    var day = String(ev.startsAt || '').slice(0, 10);
-    return title + '|' + day;
+  /* Identidade de sessão: título inteiro, instante, duração e local.
+     Sem local ou horário confiável não há fusão entre IDs distintos. */
+  function instant(value) {
+    if (!value || !/T\d{2}:\d{2}.*(?:Z|[+-]\d{2}:\d{2})$/i.test(String(value))) return '';
+    var ms = Date.parse(value);
+    return isNaN(ms) ? '' : new Date(ms).toISOString();
   }
-
+  function dedupeKey(ev) {
+    var title = normalize(ev.title), start = instant(ev.startsAt);
+    var city = normalize(ev.city), venue = normalize(ev.venue), end = ev.endsAt ? instant(ev.endsAt) : '';
+    if (!title || !start || !city || !venue || (ev.endsAt && !end)) return null;
+    return JSON.stringify([title, start, end, city, venue, !!ev.online]);
+  }
+  function eventIds(ev) {
+    return Array.from(new Set([ev.id].concat(ev.aliasIds || []).filter(Boolean)));
+  }
+  function mergeEvent(keep, other, aliases) {
+    var copy = Object.assign({}, keep);
+    copy.sources = Array.from(new Set([].concat(keep.sources || [], keep.source || [], other.sources || [], other.source || []).filter(Boolean)));
+    ['priceMin', 'priceMax', 'venue', 'address', 'url', 'description'].forEach(function (f) {
+      if ((copy[f] == null || copy[f] === '') && other[f] != null && other[f] !== '') copy[f] = other[f];
+    });
+    if (aliases) copy.aliasIds = Array.from(new Set(eventIds(keep).concat(eventIds(other)))).filter(function (id) { return id !== copy.id; });
+    return copy;
+  }
   function dedupeEvents(events) {
-    var seen = {}, out = [], removed = 0;
+    var byId = new Map(), unique = [], seen = new Map(), out = [], removed = 0;
     (events || []).forEach(function (ev) {
-      var k = dedupeKey(ev);
-      if (seen[k]) {
+      if (ev.id && byId.has(ev.id)) {
+        var i = byId.get(ev.id), prev = unique[i];
+        var newer = String(ev.verifiedAt || '') >= String(prev.verifiedAt || '');
+        unique[i] = mergeEvent(newer ? ev : prev, newer ? prev : ev, true);
         removed++;
-        var keep = seen[k];
-        // Mantém o registro mais completo; acumula as fontes.
-        keep.sources = keep.sources || [keep.source];
-        if (ev.source && keep.sources.indexOf(ev.source) === -1) keep.sources.push(ev.source);
-        ['priceMin', 'priceMax', 'venue', 'address', 'url', 'description'].forEach(function (f) {
-          if ((keep[f] == null || keep[f] === '') && ev[f] != null && ev[f] !== '') keep[f] = ev[f];
-        });
-        return;
+      } else {
+        if (ev.id) byId.set(ev.id, unique.length);
+        unique.push(Object.assign({}, ev, { sources: Array.from(new Set([].concat(ev.sources || [], ev.source || []).filter(Boolean))) }));
       }
-      var copy = Object.assign({}, ev);
-      copy.sources = ev.sources || (ev.source ? [ev.source] : []);
-      seen[k] = copy; out.push(copy);
+    });
+    unique.forEach(function (ev) {
+      var k = dedupeKey(ev);
+      if (k && seen.has(k)) {
+        var i = seen.get(k);
+        out[i] = mergeEvent(out[i], ev, true);
+        removed++;
+      } else {
+        if (k) seen.set(k, out.length);
+        out.push(ev);
+      }
     });
     return { events: out, removed: removed };
+  }
+
+  /* Agrupamento visual, nunca uma fusão de sessões.
+     seriesId é opcional; o catálogo legado continua aceito sem alteração. */
+  function groupIdentity(ev) {
+    var title = normalize(ev.title), city = normalize(ev.city), cat = ev.categoryId || '';
+    var year = String(ev.startsAt || '').slice(0, 4);
+    if (ev.seriesId) return { key: JSON.stringify(['series', ev.seriesId, city, cat]), title: ev.seriesTitle || ev.title };
+    var artist = normalize(ev.artist).replace(/^sandy junior$/, 'sandy e junior');
+    if (cat === 'shows' && city === 'sao paulo' && artist === 'sandy e junior' &&
+        /^(sandy e junior sao paulo(?: nubank parque| morumbis)?|sandy e junior nada e por acaso morumbis(?: data extra)?)$/.test(title)) {
+      return { key: JSON.stringify(['sandy-junior-sp', year]), title: 'Sandy e Junior — São Paulo' };
+    }
+    var venue = normalize(ev.venue);
+    return { key: title && city && venue && year ? JSON.stringify([title, cat, city, venue, year, !!ev.online]) :
+      JSON.stringify(['individual', ev.id || ev.startsAt, title, city, venue, cat]), title: ev.title };
+  }
+  function groupEvents(events) {
+    var groups = new Map();
+    (events || []).forEach(function (ev) {
+      var identity = groupIdentity(ev);
+      if (!groups.has(identity.key)) groups.set(identity.key, { key: identity.key, title: identity.title, sessions: [] });
+      groups.get(identity.key).sessions.push(ev);
+    });
+    return Array.from(groups.values()).map(function (group) {
+      group.sessions.sort(function (a, b) { return new Date(a.startsAt) - new Date(b.startsAt); });
+      return group;
+    });
+  }
+  function homeGroups(events, state, ctx) {
+    var groups = groupEvents(events);
+    var used = new Set();
+    function take(list) {
+      return list.filter(function (g) { return !used.has(g.key); }).slice(0, 6).map(function (g) { used.add(g.key); return g; });
+    }
+    var followed = take(groups.filter(function (g) {
+      return g.sessions.some(function (e) { return (state.following || []).some(function (f) { return matchesFollow(e, f); }); });
+    }));
+    var free = take(groups.filter(function (g) { return g.sessions.some(function (e) { return e.priceMin === 0; }); }));
+    var scored = groups.map(function (g) {
+      return { g: g, score: Math.max.apply(null, g.sessions.map(function (e) { return scoreEvent(e, state, ctx).score; })) };
+    }).filter(function (x) { return x.score > 0; }).sort(function (a, b) { return b.score - a.score; });
+    var recommended = take(scored.map(function (x) { return x.g; }));
+    var upcoming = take(groups);
+    return { recommended: recommended, followed: followed, free: free, upcoming: upcoming };
+  }
+  function sessionValue(values, ev) {
+    var ids = eventIds(ev);
+    for (var i = 0; i < ids.length; i++) if (values && values[ids[i]]) return values[ids[i]];
+    return '';
   }
 
   /* Correspondência de monitoramento: nome ou apelido precisa aparecer como
@@ -78,7 +147,7 @@
     var now = ctx.now ? new Date(ctx.now) : new Date();
     return (events || []).filter(function (ev) {
       var start = new Date(ev.startsAt);
-      if (f.onlyFuture !== false && start < now && !ev.endsAt) return false;
+      if (f.onlyFuture !== false && new Date(ev.endsAt || ev.startsAt) < now) return false;
       if (f.query) {
         var hay = normalize([ev.title, ev.artist, ev.organizer, ev.venue, ev.city, ev.description].join(' '));
         if (hay.indexOf(normalize(f.query)) === -1) return false;
@@ -124,11 +193,11 @@
     var fb = state.feedback || {};
     var likedCats = {}, likedArtists = {};
     (ctx.allEvents || []).forEach(function (e) {
-      if (fb[e.id] === 'like') { likedCats[e.categoryId] = true; if (e.artist) likedArtists[normalize(e.artist)] = true; }
+      if (sessionValue(fb, e) === 'like') { likedCats[e.categoryId] = true; if (e.artist) likedArtists[normalize(e.artist)] = true; }
     });
     if (likedCats[ev.categoryId]) { score += 8; reasons.push('Parecido com o que você curtiu'); }
     if (ev.artist && likedArtists[normalize(ev.artist)]) { score += 12; reasons.push('Artista que você já curtiu'); }
-    if (fb[ev.id] === 'dislike') score -= 1000;
+    if (sessionValue(fb, ev) === 'dislike') score -= 1000;
     return { score: score, reasons: reasons };
   }
 
@@ -171,7 +240,7 @@
   }
 
   var api = { normalize: normalize, haversineKm: haversineKm, dedupeKey: dedupeKey,
-    dedupeEvents: dedupeEvents, matchesFollow: matchesFollow, isExcluded: isExcluded,
+    dedupeEvents: dedupeEvents, groupEvents: groupEvents, homeGroups: homeGroups, eventIds: eventIds, sessionValue: sessionValue, matchesFollow: matchesFollow, isExcluded: isExcluded,
     filterEvents: filterEvents, scoreEvent: scoreEvent, buildICS: buildICS,
     serializeState: serializeState, parseState: parseState };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

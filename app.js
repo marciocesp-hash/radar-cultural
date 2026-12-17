@@ -72,7 +72,7 @@
   }
   function fmtData(iso) {
     return new Date(iso).toLocaleString('pt-BR', { weekday: 'short', day: '2-digit',
-      month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+      month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo' });
   }
   function fmtPreco(ev) {
     if (ev.priceMin === 0) return '<span class="gratis">Gratuito</span>';
@@ -91,23 +91,23 @@
       exclusions: state.prefs.exclusions };
   }
 
-  function cartao(ev, comMotivos) {
+  function cartao(ev, comMotivos, tituloGrupo) {
     var dist = C.haversineKm(HOME, ev);
     var motivos = comMotivos ? C.scoreEvent(ev, state, ctx()).reasons : [];
-    var salvo = state.saved[ev.id] || '';
-    var fb = state.feedback[ev.id] || '';
+    var salvo = C.sessionValue(state.saved, ev);
+    var fb = C.sessionValue(state.feedback, ev);
     var opcoes = '<option value="">Salvar na agenda…</option>' + Object.keys(STATUS_AGENDA).map(function (k) {
       return '<option value="' + k + '"' + (salvo === k ? ' selected' : '') + '>' + STATUS_AGENDA[k] + '</option>';
     }).join('');
-    return '<article class="cartao">' +
+    return '<article class="cartao' + (tituloGrupo ? ' sessao' : '') + '" data-event-id="' + esc(ev.id) + '">' +
       '<div class="selos"><span class="selo categoria">' + esc(catNome(ev.categoryId)) + '</span>' +
       '<span class="selo">' + esc(ev.status || 'não verificado') + '</span>' +
       '<span class="selo' + (ev.ticketStatus === 'esgotado-parcial' ? ' alerta' : '') + '">' +
         esc(STATUS_INGRESSO[ev.ticketStatus] || 'Venda não informada') + '</span>' +
       (ev.online ? '<span class="selo">Online</span>' : '') + '</div>' +
-      '<h3>' + esc(ev.title) + '</h3>' +
+      (tituloGrupo ? (C.normalize(ev.title) !== C.normalize(tituloGrupo) ? '<div class="meta">' + esc(ev.title) + '</div>' : '') : '<h3>' + esc(ev.title) + '</h3>') +
       (ev.artist ? '<div class="meta">' + esc(ev.artist) + '</div>' : '') +
-      '<div class="meta">📅 ' + fmtData(ev.startsAt) + '</div>' +
+      '<div class="meta">📅 ' + fmtData(ev.startsAt) + (ev.endsAt ? ' até ' + fmtData(ev.endsAt) : '') + '</div>' +
       '<div class="meta">📍 ' + esc([ev.venue, ev.city].filter(Boolean).join(' · ')) +
         (dist != null ? ' · ~' + Math.round(dist) + ' km de Guarulhos' : '') + '</div>' +
       (ev.description ? '<p class="suave" style="margin:0">' + esc(ev.description) + '</p>' : '') +
@@ -125,33 +125,44 @@
           (fb === 'dislike' ? 'Oculto' : 'Não me interessa') + '</button>' +
       '</div></article>';
   }
-  function grade(lista, comMotivos) {
-    if (!lista.length) return '<div class="vazio">Nenhum evento com esses critérios por enquanto.<br>' +
-      'Ajuste os filtros ou atualize as fontes.</div>';
-    return '<div class="grade">' + lista.map(function (ev) { return cartao(ev, comMotivos); }).join('') + '</div>';
+  var gruposAbertos = new Set();
+  function gradeGrupos(grupos, comMotivos) {
+    if (!grupos.length) return '<div class="vazio">Nenhum evento com esses critérios por enquanto.</div>';
+    return '<div class="grade">' + grupos.map(function (g) {
+      if (g.sessions.length === 1) return cartao(g.sessions[0], comMotivos);
+      var locais = Array.from(new Set(g.sessions.map(function (e) { return e.venue; }).filter(Boolean)));
+      var periods = g.sessions.filter(function (e) { return !!e.endsAt; }).length;
+      var label = periods ? g.sessions.length + ' datas ou períodos' : g.sessions.length + ' apresentações';
+      var byDate = g.sessions.slice().sort(function (a,b) { return new Date(a.startsAt) - new Date(b.startsAt); });
+      var proxima = byDate[0];
+      return '<article class="cartao grupo-evento" data-group-key="' + esc(g.key) + '">' +
+        '<span class="selo categoria">' + esc(catNome(proxima.categoryId)) + '</span>' +
+        '<h3>' + esc(g.title) + '</h3>' +
+        '<div class="meta">📅 A partir de ' + fmtData(proxima.startsAt) + '</div>' +
+        '<div class="meta">📍 ' + esc(locais.join(' · ')) + '</div>' +
+        '<details class="sessoes" data-sessoes="' + esc(g.key) + '"' + (gruposAbertos.has(g.key) ? ' open' : '') + '>' +
+        '<summary>Ver ' + label + '</summary>' +
+        '<div class="lista-sessoes">' + g.sessions.map(function (ev) { return cartao(ev, comMotivos, g.title); }).join('') + '</div></details></article>';
+    }).join('') + '</div>';
   }
+  function grade(lista, comMotivos) { return gradeGrupos(C.groupEvents(lista), comMotivos); }
 
   /* ---------- Início ---------- */
   function renderInicio() {
     var futuros = C.filterEvents(eventos, {}, ctx());
-    var recomendados = futuros.map(function (ev) {
-        return { ev: ev, s: C.scoreEvent(ev, state, ctx()) };
-      }).filter(function (x) { return x.s.score > 0; })
-      .sort(function (a, b) { return b.s.score - a.s.score || new Date(a.ev.startsAt) - new Date(b.ev.startsAt); })
-      .slice(0, 6).map(function (x) { return x.ev; });
-    var seguidos = futuros.filter(function (ev) {
-      return state.following.some(function (f) { return C.matchesFollow(ev, f); });
-    }).slice(0, 6);
-    var proximos = futuros.slice(0, 6);
-    var gratuitos = futuros.filter(function (ev) { return ev.priceMin === 0; }).slice(0, 6);
+    var grupos = C.homeGroups(futuros, state, ctx());
+    var secao = function (nome, lista, motivos) {
+      return lista.length ? '<h2>' + nome + '</h2>' + gradeGrupos(lista, motivos) : '';
+    };
     $('#aba-inicio').innerHTML =
-      '<p class="suave">O radar busca por você: ' + futuros.length + ' eventos futuros em ' +
-        esc(state.prefs.region) + ', a partir de ' + esc(state.prefs.city) +
-        '. Exclusões ativas: ' + esc(state.prefs.exclusions.join(', ') || 'nenhuma') + '.</p>' +
-      '<h2>Recomendados para você</h2>' + grade(recomendados, true) +
-      '<h2>De quem você segue</h2>' + grade(seguidos, true) +
-      '<h2>Gratuitos em destaque</h2>' + grade(gratuitos, true) +
-      '<h2>Próximos eventos</h2>' + grade(proximos, false);
+      '<p class="suave">' + C.groupEvents(futuros).length + ' eventos · ' + futuros.length + ' datas ou períodos em ' +
+        esc(state.prefs.region) + ', a partir de ' + esc(state.prefs.city) + '.</p>' +
+      secao('Recomendados para você', grupos.recommended, true) +
+      secao('De quem você segue', grupos.followed, true) +
+      secao('Gratuitos em destaque', grupos.free, true) +
+      secao('Próximos eventos', grupos.upcoming, false) +
+      (!futuros.length ? '<div class="vazio">Nenhum evento futuro por enquanto.</div>' : '') +
+      '<p class="suave">Encontre todas as datas e eventos na aba Explorar.</p>';
   }
 
   /* ---------- Explorar ---------- */
@@ -197,7 +208,7 @@
         '</select></label></div></div>' +
       '<label class="check"><input type="checkbox" id="f-gratis"' + (filtros.freeOnly ? ' checked' : '') + '> Só eventos gratuitos</label>' +
       '</div>' +
-      '<p class="suave">' + lista.length + ' evento(s) encontrado(s).</p>' + grade(lista, true) +
+      '<p class="suave">' + C.groupEvents(lista).length + ' evento(s) · ' + lista.length + ' datas ou períodos encontrados.</p>' + grade(lista, true) +
       '<details><summary>Adicionar evento manualmente (fonte sem integração)</summary>' +
       '<label>Título<input type="text" id="m-titulo"></label>' +
       '<label>Categoria<select id="m-cat">' + state.categories.map(function (c) {
@@ -278,9 +289,9 @@
   /* ---------- Agenda ---------- */
   var mesAgenda = new Date(); mesAgenda.setDate(1);
   function renderAgenda() {
-    var salvos = eventos.filter(function (ev) { return state.saved[ev.id]; });
+    var salvos = eventos.filter(function (ev) { return C.sessionValue(state.saved, ev); });
     var grupos = Object.keys(STATUS_AGENDA).map(function (k) {
-      var lista = salvos.filter(function (ev) { return state.saved[ev.id] === k; });
+      var lista = salvos.filter(function (ev) { return C.sessionValue(state.saved, ev) === k; });
       return lista.length ? '<h3>' + STATUS_AGENDA[k] + ' (' + lista.length + ')</h3>' + grade(lista, false) : '';
     }).join('');
     var ano = mesAgenda.getFullYear(), mes = mesAgenda.getMonth();
@@ -289,8 +300,14 @@
     for (var i = 0; i < primeiro.getDay(); i++) celulas += '<div class="dia"></div>';
     for (var d = 1; d <= dias; d++) {
       var doDia = salvos.filter(function (ev) {
-        var dt = new Date(ev.startsAt);
-        return dt.getFullYear() === ano && dt.getMonth() === mes && dt.getDate() === d;
+        var dateText = function (iso) {
+          var parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date(iso));
+          var values = {};
+          parts.forEach(function (p) { values[p.type] = p.value; });
+          return values.year + '-' + values.month + '-' + values.day;
+        };
+        var day = ano + '-' + String(mes + 1).padStart(2, '0') + '-' + String(d).padStart(2, '0');
+        return day >= dateText(ev.startsAt) && day <= dateText(ev.endsAt || ev.startsAt);
       });
       var hoje = new Date();
       celulas += '<div class="dia' + (hoje.getDate() === d && hoje.getMonth() === mes && hoje.getFullYear() === ano ? ' hoje' : '') +
@@ -309,7 +326,7 @@
     $('#mes-prox').addEventListener('click', function () { mesAgenda.setMonth(mesAgenda.getMonth() + 1); renderAgenda(); });
     $('#exportar-ics').addEventListener('click', function () {
       var lista = salvos.filter(function (ev) {
-        return ['interesse', 'pretendo', 'ingresso'].indexOf(state.saved[ev.id]) !== -1; });
+        return ['interesse', 'pretendo', 'ingresso'].indexOf(C.sessionValue(state.saved, ev)) !== -1; });
       if (!lista.length) { aviso('Nenhum evento exportável na agenda.'); return; }
       baixar('radar-cultural.ics', C.buildICS(lista), 'text/calendar');
       aviso(lista.length + ' evento(s) exportado(s) em .ics.');
@@ -496,19 +513,29 @@
       window.scrollTo(0, 0);
     });
   });
+  document.addEventListener('toggle', function (e) {
+    if (!e.target.dataset || !e.target.dataset.sessoes) return;
+    if (e.target.open) gruposAbertos.add(e.target.dataset.sessoes);
+    else gruposAbertos.delete(e.target.dataset.sessoes);
+  }, true);
   document.addEventListener('change', function (e) {
     var sel = e.target.closest && e.target.closest('[data-salvar]');
     if (!sel) return;
-    if (sel.value) state.saved[sel.dataset.salvar] = sel.value;
-    else delete state.saved[sel.dataset.salvar];
-    salvar(); renderAgenda(); aviso('Agenda atualizada.');
+    var ev = eventos.find(function (x) { return x.id === sel.dataset.salvar; });
+    var ids = ev ? C.eventIds(ev) : [sel.dataset.salvar];
+    ids.forEach(function (id) { if (sel.value) state.saved[id] = sel.value; else delete state.saved[id]; });
+    salvar();
+    document.querySelectorAll('[data-salvar]').forEach(function (other) { if (ids.indexOf(other.dataset.salvar) !== -1) other.value = sel.value; });
+    renderAgenda(); aviso('Agenda atualizada.');
   });
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-feedback]');
     if (!b) return;
     var id = b.dataset.id;
-    state.feedback[id] = state.feedback[id] === b.dataset.feedback ? null : b.dataset.feedback;
-    if (!state.feedback[id]) delete state.feedback[id];
+    var ev = eventos.find(function (x) { return x.id === id; });
+    var ids = ev ? C.eventIds(ev) : [id];
+    var value = (ev ? C.sessionValue(state.feedback, ev) : state.feedback[id]) === b.dataset.feedback ? null : b.dataset.feedback;
+    ids.forEach(function (key) { if (value) state.feedback[key] = value; else delete state.feedback[key]; });
     salvar(); renderTudo();
     aviso(b.dataset.feedback === 'like' ? 'Anotado: mais eventos assim.' : 'Anotado: menos eventos assim.');
   });

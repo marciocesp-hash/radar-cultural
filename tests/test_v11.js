@@ -1,0 +1,22 @@
+'use strict';
+const assert=require('node:assert/strict');
+const C=require('../core');
+const data=require('../data/eventos.json').events;
+let n=0;
+function test(name, fn){ fn(); n++; console.log('OK '+name); }
+const base={id:'a',title:'Peça — ato I',categoryId:'teatro',city:'São Paulo',venue:'Teatro A',startsAt:'2027-01-05T19:00:00-03:00',priceMin:20,source:'A',verifiedAt:'2026-12-17'};
+test('24 sessões da base intactas, 11 grupos',()=>{const g=C.groupEvents(C.dedupeEvents(data).events);assert.equal(g.length,11);assert.equal(g.flatMap(x=>x.sessions).length,24);assert.equal(g.find(x=>x.title.startsWith('Sandy e Junior')).sessions.length,12);assert.equal(g.find(x=>x.title==='Lollapalooza Brasil 2027').sessions.length,3);assert.deepEqual(g.flatMap(x=>x.sessions.map(e=>e.id)).sort(),data.map(e=>e.id).sort());});
+test('dois horários na mesma data e mesma sala preservados',()=>assert.equal(C.dedupeEvents([base,{...base,id:'b',startsAt:'2027-01-05T21:00:00-03:00'}]).events.length,2));
+test('mesmo horário em locais ou cidades diferentes preservado',()=>assert.equal(C.dedupeEvents([base,{...base,id:'b',venue:'Teatro B'},{...base,id:'c',city:'Guarulhos'}]).events.length,3));
+test('títulos com subtítulos diferentes preservados',()=>assert.equal(C.dedupeEvents([base,{...base,id:'b',title:'Peça — ato II'}]).events.length,2));
+test('período e sessão não se confundem',()=>assert.equal(C.dedupeEvents([base,{...base,id:'b',endsAt:'2027-01-06T19:00:00-03:00'}]).events.length,2));
+test('mesmo instante UTC/local com fontes diferentes agrega IDs',()=>{const r=C.dedupeEvents([base,{...base,id:'b',startsAt:'2027-01-05T22:00:00Z',source:'B'}]);assert.equal(r.events.length,1);assert.deepEqual(r.events[0].aliasIds,['b']);assert.deepEqual(r.events[0].sources,['A','B']);assert.equal(C.sessionValue({b:'pretendo'},r.events[0]),'pretendo');});
+test('dados ausentes não provocam fusão especulativa',()=>assert.equal(C.dedupeEvents([{...base,venue:null},{...base,id:'b',venue:null}]).events.length,2));
+test('mesmo ID com mudança de horário atualiza sem duplicar',()=>{const r=C.dedupeEvents([base,{...base,startsAt:'2027-01-06T22:00:00Z',verifiedAt:'2026-12-18'}]);assert.equal(r.events.length,1);assert.equal(r.events[0].startsAt,'2027-01-06T22:00:00Z');});
+test('dados da fonte e preço específicos preservados ao agrupar',()=>{const b={...base,id:'b',priceMin:90,startsAt:'2027-01-05T21:00:00-03:00',url:'https://example.org/b'};const g=C.groupEvents([base,b]);assert.equal(g.length,1);assert.deepEqual(g[0].sessions,[base,b]);});
+test('eventos diferentes do mesmo artista não são agrupados',()=>{assert.equal(C.groupEvents([{...base,artist:'X'},{...base,id:'b',artist:'X',title:'Outra peça'}]).length,2);});
+test('grupos da página inicial são mutuamente exclusivos',()=>{const state={categories:[{id:'shows',active:true}],following:[{name:'Sandy e Junior'},{name:'Lollapalooza'}],feedback:{}};const sections=C.homeGroups(data,state,{allEvents:data});const groups=Object.values(sections).flat();assert.equal(new Set(groups.map(x=>x.key)).size,groups.length);assert.equal(groups.length,11);assert.equal(groups.flatMap(x=>x.sessions).length,24);});
+test('filtragem antecede o agrupamento e mantém preços por sessão',()=>{const two=[base,{...base,id:'b',priceMin:80,startsAt:'2027-01-05T21:00:00-03:00'}];const g=C.groupEvents(C.filterEvents(two,{maxPrice:30},{now:'2026-12-17'}));assert.equal(g[0].sessions.length,1);});
+test('períodos terminados saem da descoberta, períodos ativos ficam',()=>{const items=[{...base,endsAt:'2027-01-06T22:00:00Z'},{...base,id:'b',endsAt:'2027-01-15T22:00:00Z'}];assert.deepEqual(C.filterEvents(items,{}, {now:'2027-01-10'}).map(e=>e.id),['b']);});
+test('ICS continua independente por ID e hora',()=>{const b={...base,id:'b',startsAt:'2027-01-05T21:00:00-03:00'};const ics=C.buildICS([base,b],'2026-12-17T00:00:00Z');assert.match(ics,/UID:a@radar-cultural/);assert.match(ics,/UID:b@radar-cultural/);assert.match(ics,/DTSTART:20270106T000000Z/);});
+console.log(n+' testes v1.1 aprovados');

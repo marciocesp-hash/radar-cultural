@@ -14,7 +14,7 @@ Uso:
       --saida /tmp/eventos.json   # teste offline, sem rede e sem chave
 """
 import argparse, json, os, sys, unicodedata, urllib.parse, urllib.request
-from datetime import date, timedelta
+from datetime import date, timedelta, datetime, timezone
 
 API = "https://app.ticketmaster.com/discovery/v2/events.json"
 
@@ -23,30 +23,59 @@ def normalizar(texto):
     texto = "".join(c for c in texto if unicodedata.category(c) != "Mn")
     return " ".join("".join(c if c.isalnum() else " " for c in texto.lower()).split())
 
+def instante(valor):
+    if not valor or "T" not in str(valor):
+        return None
+    try:
+        dt = datetime.fromisoformat(str(valor).replace("Z", "+00:00"))
+        return dt.astimezone(timezone.utc).isoformat() if dt.tzinfo else None
+    except (ValueError, TypeError):
+        return None
+
 def chave_dedupe(ev):
-    nucleo = str(ev.get("title") or "").replace("|", "\u2014").split("\u2014")[0]
-    titulo = normalizar(nucleo)
-    for termo in ("pre venda", "venda geral", "ingressos", "show"):
-        titulo = titulo.replace(termo, " ")
-    return f"{' '.join(titulo.split())}|{str(ev.get('startsAt',''))[:10]}"
+    titulo, inicio = normalizar(ev.get("title")), instante(ev.get("startsAt"))
+    cidade, local = normalizar(ev.get("city")), normalizar(ev.get("venue"))
+    fim = instante(ev.get("endsAt"))
+    if not all((titulo, inicio, cidade, local)) or (ev.get("endsAt") and not fim):
+        return None
+    return (titulo, inicio, fim, cidade, local, bool(ev.get("online")))
+
+def mesclar_registros(manter, outro):
+    copia = dict(manter)
+    copia["sources"] = list(dict.fromkeys(x for x in (
+        (manter.get("sources") or []) + [manter.get("source")] +
+        (outro.get("sources") or []) + [outro.get("source")]) if x))
+    for campo in ("priceMin", "priceMax", "venue", "address", "url", "description"):
+        if copia.get(campo) in (None, "") and outro.get(campo) not in (None, ""):
+            copia[campo] = outro[campo]
+    ids = [manter.get("id")] + (manter.get("aliasIds") or []) + [outro.get("id")] + (outro.get("aliasIds") or [])
+    copia["aliasIds"] = list(dict.fromkeys(x for x in ids if x and x != copia.get("id")))
+    return copia
 
 def deduplicar(eventos):
-    vistos, saida = {}, []
+    por_id, unicos, vistos, saida = {}, [], {}, []
     for ev in eventos:
+        eid = ev.get("id")
+        if eid and eid in por_id:
+            i = por_id[eid]
+            anterior = unicos[i]
+            novo = (ev.get("verifiedAt") or "") >= (anterior.get("verifiedAt") or "")
+            unicos[i] = mesclar_registros(ev if novo else anterior, anterior if novo else ev)
+        else:
+            if eid:
+                por_id[eid] = len(unicos)
+            copia = dict(ev)
+            copia["sources"] = list(dict.fromkeys(x for x in (ev.get("sources") or []) + [ev.get("source")] if x))
+            unicos.append(copia)
+    for ev in unicos:
         k = chave_dedupe(ev)
-        if k in vistos:
-            manter = vistos[k]
-            manter.setdefault("sources", [manter.get("source")])
-            if ev.get("source") not in manter["sources"]:
-                manter["sources"].append(ev.get("source"))
-            for campo in ("priceMin", "priceMax", "venue", "address", "url", "description"):
-                if manter.get(campo) in (None, "") and ev.get(campo) not in (None, ""):
-                    manter[campo] = ev[campo]
-            continue
-        copia = dict(ev)
-        copia["sources"] = ev.get("sources") or [ev.get("source")]
-        vistos[k] = copia
-        saida.append(copia)
+        if k is not None and k in vistos:
+            i = vistos[k]
+            saida[i] = mesclar_registros(saida[i], ev)
+        else:
+            if k is not None:
+                vistos[k] = len(saida)
+            saida.append(ev)
     return saida
 
 def _cidade_por_coordenadas(local):
