@@ -1,6 +1,33 @@
 {
  "events": [
   {
+   "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
+   "categoryId": "astronomia",
+   "city": "São Paulo",
+   "description": "Sessão especial gratuita, apresentação única conduzida pelo astrônomo Marcelo Rubinho; ingressos cortesia pela plataforma oficial dois dias antes. Duração de 40 minutos, classificação livre.",
+   "id": "planetario-ibirapuera-ultimo-ceu-dinossauros-2026-12-18",
+   "online": false,
+   "organizer": "Planetário Ibirapuera / Urbia",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Divulgação Urbia via CFNotícias; ingressos em planetario.ingresse.com",
+   "sources": [
+    "Divulgação Urbia via CFNotícias"
+   ],
+   "startsAt": "2026-12-18T15:00:00-03:00",
+   "status": "anunciado",
+   "tags": [
+    "astronomia",
+    "planetário",
+    "gratuito"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "O Último Céu dos Dinossauros — sessão gratuita (Planetário Ibirapuera)",
+   "url": "https://cfnoticias.com.br/o-que-a-ciencia-explica-sobre-a-estrela-de-belem-planetario-ibirapuera-desvenda-o-misterio-natalino/",
+   "venue": "Planetário Ibirapuera",
+   "verifiedAt": "2026-12-18"
+  },
+  {
    "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
    "artist": "Brasil Jazz Sinfônica",
    "categoryId": "shows",
@@ -14,6 +41,9 @@
    "priceMax": 70,
    "priceMin": 21,
    "source": "Jornal Agora Guarulhos (programação do Sesc Guarulhos)",
+   "sources": [
+    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
+   ],
    "startsAt": "2026-12-18T20:00:00-03:00",
    "status": "anunciado",
    "tags": [
@@ -25,10 +55,7 @@
    "title": "Brasil em Jazz — Big Band Brasil Jazz Sinfônica",
    "url": "https://jornalagoraguarulhos.com.br/2026/12/14/sesc-guarulhos-tem-shows-de-jazz-feira-agroecologica-e-atividades-gratuitas-nesta-semana/",
    "venue": "Teatro do Sesc Guarulhos",
-   "verifiedAt": "2026-12-17",
-   "sources": [
-    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
-   ]
+   "verifiedAt": "2026-12-17"
   },
   {
    "categoryId": "festivais",
@@ -43,6 +70,9 @@
    "priceMax": 0,
    "priceMin": 0,
    "source": "Aproveite a Cidade / divulgação Sesc SP",
+   "sources": [
+    "Aproveite a Cidade / divulgação Sesc SP"
+   ],
    "startsAt": "2026-12-19T09:00:00-03:00",
    "status": "anunciado",
    "tags": [
@@ -55,10 +85,7 @@
    "title": "Inauguração do Sesc Parque Dom Pedro II (programação gratuita)",
    "url": "https://aproveiteacidade.com/sesc-parque-dom-pedro-ii/",
    "venue": "Sesc Parque Dom Pedro II",
-   "verifiedAt": "2026-12-17",
-   "sources": [
-    "Aproveite a Cidade / divulgação Sesc SP"
-   ]
+   "verifiedAt": "2026-12-17"
   },
   {
    "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
@@ -73,6 +100,9 @@
    "priceMax": 0,
    "priceMin": 0,
    "source": "Jornal Agora Guarulhos (programação do Sesc Guarulhos)",
+   "sources": [
+    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
+   ],
    "startsAt": "2026-12-19T11:00:00-03:00",
    "status": "anunciado",
    "tags": [
@@ -84,10 +114,34 @@
    "title": "Cine Crochê: Betânia (dir. Marcelo Botta)",
    "url": "https://jornalagoraguarulhos.com.br/2026/12/14/sesc-guarulhos-tem-shows-de-jazz-feira-agroecologica-e-atividades-gratuitas-nesta-semana/",
    "venue": "Sesc Guarulhos",
-   "verifiedAt": "2026-12-17",
+   "verifiedAt": "2026-12-17"
+  },
+  {
+   "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
+   "categoryId": "astronomia",
+   "city": "São Paulo",
+   "description": "Sessão especial de Natal ao vivo com o astrônomo Marcelo Rubinho sobre a hipótese astronômica da Estrela de Belém. Duração de 40 minutos, classificação livre.",
+   "id": "planetario-ibirapuera-estrela-de-belem-2026-12-19",
+   "online": false,
+   "organizer": "Planetário Ibirapuera / Urbia",
+   "priceMax": 36,
+   "priceMin": 18,
+   "source": "Planetário Ibirapuera (página oficial de ingressos) + divulgação Urbia",
    "sources": [
-    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
-   ]
+    "Planetário Ibirapuera (planetario.ingresse.com)"
+   ],
+   "startsAt": "2026-12-19T15:00:00-03:00",
+   "status": "anunciado",
+   "tags": [
+    "astronomia",
+    "planetário",
+    "natal"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "A Estrela de Belém — sessão especial ao vivo (Planetário Ibirapuera)",
+   "url": "https://planetario.ingresse.com/estrela-de-belem/",
+   "venue": "Planetário Ibirapuera",
+   "verifiedAt": "2026-12-18"
   },
   {
    "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
@@ -103,6 +157,9 @@
    "priceMax": 70,
    "priceMin": 21,
    "source": "Jornal Agora Guarulhos (programação do Sesc Guarulhos)",
+   "sources": [
+    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
+   ],
    "startsAt": "2026-12-19T20:00:00-03:00",
    "status": "anunciado",
    "tags": [
@@ -114,10 +171,35 @@
    "title": "Cordas no Rock — Cordas Brasil Jazz Sinfônica",
    "url": "https://jornalagoraguarulhos.com.br/2026/12/14/sesc-guarulhos-tem-shows-de-jazz-feira-agroecologica-e-atividades-gratuitas-nesta-semana/",
    "venue": "Teatro do Sesc Guarulhos",
-   "verifiedAt": "2026-12-17",
+   "verifiedAt": "2026-12-17"
+  },
+  {
+   "address": "Avenida Monteiro Lobato, 734, Macedo",
+   "categoryId": "shows",
+   "city": "Guarulhos",
+   "description": "Obra para coro infantojuvenil, orquestra e narração criada para os 65 anos do Conservatório Municipal de Artes de Guarulhos, em homenagem aos povos originários. Entrada gratuita (600 ingressos, retirada 1 hora antes; entrada solidária com 1 kg de alimento não perecível). Classificação livre.",
+   "id": "guarulhos-cantata-dos-kurumins-2026-12-19",
+   "online": false,
+   "organizer": "Secretaria de Cultura e Turismo de Guarulhos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Guarulhos Cultural / divulgação da Secretaria de Cultura e Turismo de Guarulhos",
    "sources": [
-    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
-   ]
+    "Guarulhos Cultural"
+   ],
+   "startsAt": "2026-12-19T20:00:00-03:00",
+   "status": "anunciado",
+   "tags": [
+    "concerto",
+    "coro",
+    "gratuito",
+    "guarulhos"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "A Cantata dos Kurumins (Teatro Adamastor)",
+   "url": "https://guarulhoscultural.com.br/cantata-dos-kurumins-fecha-a-temporada-musical-de-guarulhos-com-homenagem-aos-povos-originarios/",
+   "venue": "Teatro Adamastor",
+   "verifiedAt": "2026-12-18"
   },
   {
    "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
@@ -133,6 +215,9 @@
    "priceMax": 0,
    "priceMin": 0,
    "source": "Jornal Agora Guarulhos (programação do Sesc Guarulhos)",
+   "sources": [
+    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
+   ],
    "startsAt": "2026-12-20T11:00:00-03:00",
    "status": "anunciado",
    "tags": [
@@ -145,10 +230,88 @@
    "title": "Mostra Agroecológica de Sustentabilidade",
    "url": "https://jornalagoraguarulhos.com.br/2026/12/14/sesc-guarulhos-tem-shows-de-jazz-feira-agroecologica-e-atividades-gratuitas-nesta-semana/",
    "venue": "Sesc Guarulhos — Praça de Convivência",
-   "verifiedAt": "2026-12-17",
+   "verifiedAt": "2026-12-17"
+  },
+  {
+   "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
+   "categoryId": "astronomia",
+   "city": "São Paulo",
+   "description": "Sessão especial de Natal ao vivo com o astrônomo Marcelo Rubinho sobre a hipótese astronômica da Estrela de Belém. Duração de 40 minutos, classificação livre.",
+   "id": "planetario-ibirapuera-estrela-de-belem-2026-12-20",
+   "online": false,
+   "organizer": "Planetário Ibirapuera / Urbia",
+   "priceMax": 36,
+   "priceMin": 18,
+   "source": "Planetário Ibirapuera (página oficial de ingressos) + divulgação Urbia",
    "sources": [
-    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
-   ]
+    "Planetário Ibirapuera (planetario.ingresse.com)"
+   ],
+   "startsAt": "2026-12-20T15:00:00-03:00",
+   "status": "anunciado",
+   "tags": [
+    "astronomia",
+    "planetário",
+    "natal"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "A Estrela de Belém — sessão especial ao vivo (Planetário Ibirapuera)",
+   "url": "https://planetario.ingresse.com/estrela-de-belem/",
+   "venue": "Planetário Ibirapuera",
+   "verifiedAt": "2026-12-18"
+  },
+  {
+   "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
+   "categoryId": "astronomia",
+   "city": "São Paulo",
+   "description": "Sessão gratuita sobre a história do Planetário Ibirapuera e as estrelas encobertas pelo crescimento urbano; retirada digital de ingressos dois dias antes. Recomendada a partir de 11 anos, duração de 40 minutos.",
+   "id": "planetario-ibirapuera-olhar-ceu-sp-2026-12-22",
+   "online": false,
+   "organizer": "Planetário Ibirapuera / Urbia",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Divulgação Urbia via CFNotícias; ingressos em planetario.ingresse.com",
+   "sources": [
+    "Divulgação Urbia via CFNotícias"
+   ],
+   "startsAt": "2026-12-22T11:00:00-03:00",
+   "status": "anunciado",
+   "tags": [
+    "astronomia",
+    "planetário",
+    "gratuito"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Olhar o céu de São Paulo outra vez — sessão gratuita (Planetário Ibirapuera)",
+   "url": "https://cfnoticias.com.br/o-que-a-ciencia-explica-sobre-a-estrela-de-belem-planetario-ibirapuera-desvenda-o-misterio-natalino/",
+   "venue": "Planetário Ibirapuera",
+   "verifiedAt": "2026-12-18"
+  },
+  {
+   "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
+   "categoryId": "astronomia",
+   "city": "São Paulo",
+   "description": "Sessão gratuita sobre a história do Planetário Ibirapuera e as estrelas encobertas pelo crescimento urbano; retirada digital de ingressos dois dias antes. Recomendada a partir de 11 anos, duração de 40 minutos.",
+   "id": "planetario-ibirapuera-olhar-ceu-sp-2026-12-29",
+   "online": false,
+   "organizer": "Planetário Ibirapuera / Urbia",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Divulgação Urbia via CFNotícias; ingressos em planetario.ingresse.com",
+   "sources": [
+    "Divulgação Urbia via CFNotícias"
+   ],
+   "startsAt": "2026-12-29T11:00:00-03:00",
+   "status": "anunciado",
+   "tags": [
+    "astronomia",
+    "planetário",
+    "gratuito"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Olhar o céu de São Paulo outra vez — sessão gratuita (Planetário Ibirapuera)",
+   "url": "https://cfnoticias.com.br/o-que-a-ciencia-explica-sobre-a-estrela-de-belem-planetario-ibirapuera-desvenda-o-misterio-natalino/",
+   "venue": "Planetário Ibirapuera",
+   "verifiedAt": "2026-12-18"
   },
   {
    "address": "Av. Senador Teotônio Vilela, 261, Interlagos",
@@ -165,6 +328,10 @@
    "priceMax": null,
    "priceMin": null,
    "source": "Divulgação oficial do festival via imprensa; venda exclusiva Ticketmaster Brasil",
+   "sources": [
+    "Divulgação oficial do festival via imprensa; venda exclusiva Ticketmaster Brasil",
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-03-19T11:00:00-03:00",
    "status": "confirmado",
    "tags": [
@@ -177,61 +344,57 @@
    "title": "Lollapalooza Brasil 2027",
    "url": "https://foyer.digital/post-lollapalooza-2027-line-up-ingressos.html",
    "venue": "Autódromo de Interlagos",
-   "verifiedAt": "2026-12-17",
-   "sources": [
-    "Divulgação oficial do festival via imprensa; venda exclusiva Ticketmaster Brasil",
-    "Ticketmaster (Discovery API)"
-   ]
+   "verifiedAt": "2026-12-17"
   },
   {
+   "address": null,
+   "artist": "Lollapalooza",
+   "categoryId": "festivais",
+   "city": "São Paulo",
+   "description": null,
    "id": "tm-ZFIMVHtnMZ17kKv3",
-   "title": "Lollapalooza Brasil 2027",
-   "categoryId": "festivais",
-   "artist": "Lollapalooza",
-   "description": null,
-   "startsAt": "2027-03-20T14:00:00Z",
-   "venue": "Autódromo de Interlagos",
-   "address": null,
-   "city": "São Paulo",
    "lat": -23.7033489,
    "lon": -46.7002579,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
-   "status": "confirmado",
    "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Flollapaloozabr&utm_medium=affiliate",
+   "priceMax": null,
+   "priceMin": null,
    "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
-   "tags": [],
    "sources": [
     "Ticketmaster (Discovery API)"
-   ]
+   ],
+   "startsAt": "2027-03-20T14:00:00Z",
+   "status": "confirmado",
+   "tags": [],
+   "ticketStatus": "a-venda",
+   "title": "Lollapalooza Brasil 2027",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Flollapaloozabr&utm_medium=affiliate",
+   "venue": "Autódromo de Interlagos",
+   "verifiedAt": "2026-12-17"
   },
   {
-   "id": "tm-ZFIMVHtnMZ17kKvK",
-   "title": "Lollapalooza Brasil 2027",
-   "categoryId": "festivais",
-   "artist": "Lollapalooza",
-   "description": null,
-   "startsAt": "2027-03-21T14:00:00Z",
-   "venue": "Autódromo de Interlagos",
    "address": null,
+   "artist": "Lollapalooza",
+   "categoryId": "festivais",
    "city": "São Paulo",
+   "description": null,
+   "id": "tm-ZFIMVHtnMZ17kKvK",
    "lat": -23.7033489,
    "lon": -46.7002579,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
-   "status": "confirmado",
    "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Flollapaloozabr&utm_medium=affiliate",
+   "priceMax": null,
+   "priceMin": null,
    "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
-   "tags": [],
    "sources": [
     "Ticketmaster (Discovery API)"
-   ]
+   ],
+   "startsAt": "2027-03-21T14:00:00Z",
+   "status": "confirmado",
+   "tags": [],
+   "ticketStatus": "a-venda",
+   "title": "Lollapalooza Brasil 2027",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Flollapaloozabr&utm_medium=affiliate",
+   "venue": "Autódromo de Interlagos",
+   "verifiedAt": "2026-12-17"
   },
   {
    "address": "Praça Charles Miller, s/n, Pacaembu",
@@ -247,6 +410,9 @@
    "priceMax": 695,
    "priceMin": 197.5,
    "source": "Eventim (página oficial de venda)",
+   "sources": [
+    "Eventim (página oficial de venda)"
+   ],
    "startsAt": "2027-04-10T16:00:00-03:00",
    "status": "confirmado",
    "tags": [
@@ -258,235 +424,232 @@
    "title": "Wu-Tang Clan — Wu-Tang Forever: The Final Chamber Tour",
    "url": "https://www.eventim.com.br/WuTangClan-2027",
    "venue": "Mercado Livre Arena Pacaembu",
-   "verifiedAt": "2026-12-17",
-   "sources": [
-    "Eventim (página oficial de venda)"
-   ]
+   "verifiedAt": "2026-12-17"
   },
   {
+   "address": null,
+   "artist": "Sandy & Junior",
+   "categoryId": "shows",
+   "city": "São Paulo",
+   "description": null,
    "id": "tm-ZFIMVHtnMZ17ag7x",
-   "title": "Sandy e Junior | São Paulo",
-   "categoryId": "shows",
-   "artist": "Sandy & Junior",
-   "description": null,
+   "lat": -23.5259385,
+   "lon": -46.6789892,
+   "online": false,
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Ticketmaster (Discovery API)",
+   "sources": [
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-07-01T22:30:00Z",
-   "venue": "Allianz Parque",
-   "address": null,
-   "city": "São Paulo",
-   "lat": -23.5259385,
-   "lon": -46.6789892,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
    "status": "confirmado",
-   "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
-   "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
    "tags": [],
-   "sources": [
-    "Ticketmaster (Discovery API)"
-   ]
+   "ticketStatus": "a-venda",
+   "title": "Sandy e Junior | São Paulo",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
+   "venue": "Allianz Parque",
+   "verifiedAt": "2026-12-17"
   },
   {
+   "address": null,
+   "artist": "Sandy & Junior",
+   "categoryId": "shows",
+   "city": "São Paulo",
+   "description": null,
    "id": "tm-ZFIMVHtnMZ17ag33",
-   "title": "Sandy e Junior | São Paulo",
-   "categoryId": "shows",
-   "artist": "Sandy & Junior",
-   "description": null,
+   "lat": -23.5259385,
+   "lon": -46.6789892,
+   "online": false,
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Ticketmaster (Discovery API)",
+   "sources": [
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-07-03T22:30:00Z",
-   "venue": "Allianz Parque",
-   "address": null,
-   "city": "São Paulo",
-   "lat": -23.5259385,
-   "lon": -46.6789892,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
    "status": "confirmado",
-   "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
-   "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
    "tags": [],
-   "sources": [
-    "Ticketmaster (Discovery API)"
-   ]
+   "ticketStatus": "a-venda",
+   "title": "Sandy e Junior | São Paulo",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
+   "venue": "Allianz Parque",
+   "verifiedAt": "2026-12-17"
   },
   {
+   "address": null,
+   "artist": "Sandy & Junior",
+   "categoryId": "shows",
+   "city": "São Paulo",
+   "description": null,
    "id": "tm-ZFIMVHtnMZ17ag34",
-   "title": "Sandy e Junior | São Paulo",
-   "categoryId": "shows",
-   "artist": "Sandy & Junior",
-   "description": null,
+   "lat": -23.5259385,
+   "lon": -46.6789892,
+   "online": false,
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Ticketmaster (Discovery API)",
+   "sources": [
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-07-09T22:30:00Z",
-   "venue": "Allianz Parque",
-   "address": null,
-   "city": "São Paulo",
-   "lat": -23.5259385,
-   "lon": -46.6789892,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
    "status": "confirmado",
-   "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
-   "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
    "tags": [],
-   "sources": [
-    "Ticketmaster (Discovery API)"
-   ]
+   "ticketStatus": "a-venda",
+   "title": "Sandy e Junior | São Paulo",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
+   "venue": "Allianz Parque",
+   "verifiedAt": "2026-12-17"
   },
   {
+   "address": null,
+   "artist": "Sandy & Junior",
+   "categoryId": "shows",
+   "city": "São Paulo",
+   "description": null,
    "id": "tm-ZFIMVHtnMZ17ag3p",
-   "title": "Sandy e Junior | São Paulo",
-   "categoryId": "shows",
-   "artist": "Sandy & Junior",
-   "description": null,
+   "lat": -23.5259385,
+   "lon": -46.6789892,
+   "online": false,
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Ticketmaster (Discovery API)",
+   "sources": [
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-07-11T22:30:00Z",
-   "venue": "Allianz Parque",
-   "address": null,
-   "city": "São Paulo",
-   "lat": -23.5259385,
-   "lon": -46.6789892,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
    "status": "confirmado",
-   "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
-   "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
    "tags": [],
-   "sources": [
-    "Ticketmaster (Discovery API)"
-   ]
+   "ticketStatus": "a-venda",
+   "title": "Sandy e Junior | São Paulo",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
+   "venue": "Allianz Parque",
+   "verifiedAt": "2026-12-17"
   },
   {
+   "address": null,
+   "artist": "Sandy & Junior",
+   "categoryId": "shows",
+   "city": "São Paulo",
+   "description": null,
    "id": "tm-ZFIMVHtnMZ17ag39",
-   "title": "Sandy e Junior | São Paulo",
-   "categoryId": "shows",
-   "artist": "Sandy & Junior",
-   "description": null,
+   "lat": -23.5259385,
+   "lon": -46.6789892,
+   "online": false,
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Ticketmaster (Discovery API)",
+   "sources": [
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-07-23T22:30:00Z",
-   "venue": "Allianz Parque",
-   "address": null,
-   "city": "São Paulo",
-   "lat": -23.5259385,
-   "lon": -46.6789892,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
    "status": "confirmado",
-   "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
-   "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
    "tags": [],
-   "sources": [
-    "Ticketmaster (Discovery API)"
-   ]
-  },
-  {
-   "id": "tm-ZFIMVHtnMZ17ag3_",
+   "ticketStatus": "a-venda",
    "title": "Sandy e Junior | São Paulo",
-   "categoryId": "shows",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
+   "venue": "Allianz Parque",
+   "verifiedAt": "2026-12-17"
+  },
+  {
+   "address": null,
    "artist": "Sandy & Junior",
+   "categoryId": "shows",
+   "city": "São Paulo",
    "description": null,
+   "id": "tm-ZFIMVHtnMZ17ag3_",
+   "lat": -23.5259385,
+   "lon": -46.6789892,
+   "online": false,
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Ticketmaster (Discovery API)",
+   "sources": [
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-07-25T22:30:00Z",
-   "venue": "Allianz Parque",
-   "address": null,
-   "city": "São Paulo",
-   "lat": -23.5259385,
-   "lon": -46.6789892,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
    "status": "confirmado",
-   "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
-   "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
    "tags": [],
-   "sources": [
-    "Ticketmaster (Discovery API)"
-   ]
+   "ticketStatus": "a-venda",
+   "title": "Sandy e Junior | São Paulo",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
+   "venue": "Allianz Parque",
+   "verifiedAt": "2026-12-17"
   },
   {
+   "address": null,
+   "artist": "Sandy & Junior",
+   "categoryId": "shows",
+   "city": "São Paulo",
+   "description": null,
    "id": "tm-ZFIMVHtnMZ17aUP_",
-   "title": "Sandy e Junior | São Paulo | Nubank Parque",
-   "categoryId": "shows",
-   "artist": "Sandy & Junior",
-   "description": null,
+   "lat": -23.5259385,
+   "lon": -46.6789892,
+   "online": false,
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Ticketmaster (Discovery API)",
+   "sources": [
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-07-29T22:30:00Z",
-   "venue": "Allianz Parque",
-   "address": null,
-   "city": "São Paulo",
-   "lat": -23.5259385,
-   "lon": -46.6789892,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
    "status": "confirmado",
-   "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
-   "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
    "tags": [],
-   "sources": [
-    "Ticketmaster (Discovery API)"
-   ]
-  },
-  {
-   "id": "tm-ZFIMVHtnMZ17aUPx",
+   "ticketStatus": "a-venda",
    "title": "Sandy e Junior | São Paulo | Nubank Parque",
-   "categoryId": "shows",
-   "artist": "Sandy & Junior",
-   "description": null,
-   "startsAt": "2027-07-31T22:30:00Z",
-   "venue": "Allianz Parque",
-   "address": null,
-   "city": "São Paulo",
-   "lat": -23.5259385,
-   "lon": -46.6789892,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
-   "status": "confirmado",
-   "online": false,
    "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
-   "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
-   "tags": [],
-   "sources": [
-    "Ticketmaster (Discovery API)"
-   ]
+   "venue": "Allianz Parque",
+   "verifiedAt": "2026-12-17"
   },
   {
-   "id": "tm-ZFIMVHtnMZ177s_E",
-   "title": "The Town Club 2027",
-   "categoryId": "festivais",
-   "artist": "The Town",
-   "description": null,
-   "startsAt": "2027-08-01T03:00:00Z",
-   "venue": "Autódromo de Interlagos",
    "address": null,
+   "artist": "Sandy & Junior",
+   "categoryId": "shows",
    "city": "São Paulo",
+   "description": null,
+   "id": "tm-ZFIMVHtnMZ17aUPx",
+   "lat": -23.5259385,
+   "lon": -46.6789892,
+   "online": false,
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Ticketmaster (Discovery API)",
+   "sources": [
+    "Ticketmaster (Discovery API)"
+   ],
+   "startsAt": "2027-07-31T22:30:00Z",
+   "status": "confirmado",
+   "tags": [],
+   "ticketStatus": "a-venda",
+   "title": "Sandy e Junior | São Paulo | Nubank Parque",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
+   "venue": "Allianz Parque",
+   "verifiedAt": "2026-12-17"
+  },
+  {
+   "address": null,
+   "artist": "The Town",
+   "categoryId": "festivais",
+   "city": "São Paulo",
+   "description": null,
+   "id": "tm-ZFIMVHtnMZ177s_E",
    "lat": -23.7033489,
    "lon": -46.7002579,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
-   "status": "confirmado",
    "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fthetownclub-2027&utm_medium=affiliate",
+   "priceMax": null,
+   "priceMin": null,
    "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
-   "tags": [],
    "sources": [
     "Ticketmaster (Discovery API)"
-   ]
+   ],
+   "startsAt": "2027-08-01T03:00:00Z",
+   "status": "confirmado",
+   "tags": [],
+   "ticketStatus": "a-venda",
+   "title": "The Town Club 2027",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fthetownclub-2027&utm_medium=affiliate",
+   "venue": "Autódromo de Interlagos",
+   "verifiedAt": "2026-12-17"
   },
   {
    "address": "Av. Francisco Matarazzo, 1.705, Água Branca",
@@ -502,6 +665,9 @@
    "priceMax": 2995,
    "priceMin": 222.5,
    "source": "Eventim (página oficial de venda)",
+   "sources": [
+    "Eventim (página oficial de venda)"
+   ],
    "startsAt": "2027-08-31T16:00:00-03:00",
    "status": "confirmado",
    "tags": [
@@ -515,10 +681,7 @@
    "title": "Santana — Planet of Free Will Global Tour",
    "url": "https://www.eventim.com.br/Santana-2027",
    "venue": "Nubank Parque",
-   "verifiedAt": "2026-12-17",
-   "sources": [
-    "Eventim (página oficial de venda)"
-   ]
+   "verifiedAt": "2026-12-17"
   },
   {
    "address": "Av. Senador Teotônio Vilela, 261, Interlagos",
@@ -535,6 +698,9 @@
    "priceMax": 940,
    "priceMin": 470,
    "source": "Imprensa especializada sobre anúncios oficiais do festival",
+   "sources": [
+    "Imprensa especializada sobre anúncios oficiais do festival"
+   ],
    "startsAt": "2027-09-04T12:00:00-03:00",
    "status": "confirmado",
    "tags": [
@@ -547,35 +713,32 @@
    "title": "The Town 2027",
    "url": "https://www.jwave.com.br/2026/12/the-town-2027-todos-os-ingressos-do-the-town-card-esgotam-em-87-minutos-e-festival-bate-recorde/",
    "venue": "Autódromo de Interlagos (Cidade da Música)",
-   "verifiedAt": "2026-12-17",
-   "sources": [
-    "Imprensa especializada sobre anúncios oficiais do festival"
-   ]
+   "verifiedAt": "2026-12-17"
   },
   {
-   "id": "tm-ZFIMVHtnMZ17azP4",
-   "title": "Sandy e Junior | São Paulo | Morumbis",
-   "categoryId": "shows",
-   "artist": "Sandy & Junior",
-   "description": null,
-   "startsAt": "2027-09-24T22:30:00Z",
-   "venue": "MorumBis",
    "address": null,
+   "artist": "Sandy & Junior",
+   "categoryId": "shows",
    "city": "São Paulo",
+   "description": null,
+   "id": "tm-ZFIMVHtnMZ17azP4",
    "lat": -23.6002654,
    "lon": -46.7210506,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
-   "status": "confirmado",
    "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-e-junior-morumbis&utm_medium=affiliate",
+   "priceMax": null,
+   "priceMin": null,
    "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
-   "tags": [],
    "sources": [
     "Ticketmaster (Discovery API)"
-   ]
+   ],
+   "startsAt": "2027-09-24T22:30:00Z",
+   "status": "confirmado",
+   "tags": [],
+   "ticketStatus": "a-venda",
+   "title": "Sandy e Junior | São Paulo | Morumbis",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-e-junior-morumbis&utm_medium=affiliate",
+   "venue": "MorumBis",
+   "verifiedAt": "2026-12-17"
   },
   {
    "address": "Praça Roberto Gomes Pedrosa, 1, Morumbi",
@@ -591,6 +754,10 @@
    "priceMax": 1450,
    "priceMin": 175,
    "source": "Ticketmaster Brasil (página oficial) + verificação logada em 16/12/2026",
+   "sources": [
+    "Ticketmaster Brasil (página oficial) + verificação logada em 16/12/2026",
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-09-26T19:30:00-03:00",
    "status": "confirmado",
    "tags": [
@@ -601,36 +768,32 @@
    "title": "Sandy e Junior — Nada É Por Acaso (MorumBIS)",
    "url": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis",
    "venue": "Estádio MorumBIS",
-   "verifiedAt": "2026-12-17",
-   "sources": [
-    "Ticketmaster Brasil (página oficial) + verificação logada em 16/12/2026",
-    "Ticketmaster (Discovery API)"
-   ]
+   "verifiedAt": "2026-12-17"
   },
   {
-   "id": "tm-ZFIMVHtnMZ17azPt",
-   "title": "Sandy e Junior | São Paulo | Morumbis",
-   "categoryId": "shows",
-   "artist": "Sandy & Junior",
-   "description": null,
-   "startsAt": "2027-09-30T22:30:00Z",
-   "venue": "MorumBis",
    "address": null,
+   "artist": "Sandy & Junior",
+   "categoryId": "shows",
    "city": "São Paulo",
+   "description": null,
+   "id": "tm-ZFIMVHtnMZ17azPt",
    "lat": -23.6002654,
    "lon": -46.7210506,
-   "priceMin": null,
-   "priceMax": null,
-   "ticketStatus": "a-venda",
-   "status": "confirmado",
    "online": false,
-   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-e-junior-morumbis&utm_medium=affiliate",
+   "priceMax": null,
+   "priceMin": null,
    "source": "Ticketmaster (Discovery API)",
-   "verifiedAt": "2026-12-17",
-   "tags": [],
    "sources": [
     "Ticketmaster (Discovery API)"
-   ]
+   ],
+   "startsAt": "2027-09-30T22:30:00Z",
+   "status": "confirmado",
+   "tags": [],
+   "ticketStatus": "a-venda",
+   "title": "Sandy e Junior | São Paulo | Morumbis",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-e-junior-morumbis&utm_medium=affiliate",
+   "venue": "MorumBis",
+   "verifiedAt": "2026-12-17"
   },
   {
    "address": "Praça Roberto Gomes Pedrosa, 1, Morumbi",
@@ -646,6 +809,10 @@
    "priceMax": 1450,
    "priceMin": 175,
    "source": "Ticketmaster Brasil (página oficial) + verificação logada em 16/12/2026",
+   "sources": [
+    "Ticketmaster Brasil (página oficial) + verificação logada em 16/12/2026",
+    "Ticketmaster (Discovery API)"
+   ],
    "startsAt": "2027-10-02T19:30:00-03:00",
    "status": "confirmado",
    "tags": [
@@ -656,13 +823,9 @@
    "title": "Sandy e Junior — Nada É Por Acaso (MorumBIS, data extra)",
    "url": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis",
    "venue": "Estádio MorumBIS",
-   "verifiedAt": "2026-12-17",
-   "sources": [
-    "Ticketmaster Brasil (página oficial) + verificação logada em 16/12/2026",
-    "Ticketmaster (Discovery API)"
-   ]
+   "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-17T15:14:00-03:00",
- "note": "Eventos reais coletados e conferidos manualmente em 17/12/2026 nas fontes indicadas em cada registro. Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-18T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 18/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
