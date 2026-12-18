@@ -40,7 +40,7 @@ sem conta, sem custo e sem depender do computador pessoal.
   lista + calendário mensal, exportação `.ics`) e **Configurações**
   (geografia, exclusões, categorias com limite financeiro por categoria,
   notificações, fontes, backup).
-- 12 categorias iniciais + categorias personalizadas (criar, ativar/desativar,
+- 13 categorias iniciais + categorias personalizadas (criar, ativar/desativar,
   limite em R$, excluir as personalizadas).
 - Recomendação com motivos legíveis e aprendizado por “tenho interesse” /
   “não me interessa”. Exclusão padrão: **k-pop** (editável).
@@ -88,3 +88,7 @@ python3 collector/coletar.py --fixture tests/fixture-ticketmaster.json --saida /
 ```
 
 Resultados e critérios de aceitação em `docs/testes.md`.
+
+## Eventos veganos (candidata)
+
+Categoria e cobertura dos 39 municípios da RMSP; instruções de coleta e integração Muse em [docs/eventos-veganos.md](docs/eventos-veganos.md).

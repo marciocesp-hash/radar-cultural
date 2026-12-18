@@ -11,7 +11,7 @@
     ['astronomia', 'Astronomia e planetários'], ['museus', 'Museus e história'],
     ['feiras-livros', 'Feiras de livros'], ['palestras', 'Palestras e congressos'],
     ['espiritas', 'Eventos espíritas'], ['festivais', 'Festivais culturais'],
-    ['cinema', 'Cinema e mostras']
+    ['cinema', 'Cinema e mostras'], ['veganos', 'Eventos veganos']
   ];
   var STATUS_AGENDA = { interesse: 'Tenho interesse', pretendo: 'Pretendo ir',
     ingresso: 'Ingresso adquirido', compareci: 'Compareci', 'sem-interesse': 'Não tenho interesse' };
@@ -50,10 +50,18 @@
     };
   }
 
+  function incluirCategoriaVegana(s) {
+    if (!s.categories.some(function (c) { return c.id === 'veganos'; })) {
+      s.categories.push({ id: 'veganos', name: 'Eventos veganos', active: true, budget: null, custom: false });
+    }
+    return s;
+  }
+
   var state;
   try { state = JSON.parse(localStorage.getItem(CHAVE)) || estadoPadrao(); }
   catch (e) { state = estadoPadrao(); }
   if (!state.categories) state = estadoPadrao();
+  incluirCategoriaVegana(state);
 
   var eventos = [];
   function recalcularEventos() {
@@ -438,7 +446,7 @@
       baixar('radar-cultural-backup.json', C.serializeState(state), 'application/json');
     });
     $('#d-importar').addEventListener('change', function (e) { lerArquivo(e, function (txt) {
-      try { state = C.parseState(txt); salvar(); recalcularEventos(); renderTudo(); aviso('Backup importado.'); }
+      try { state = incluirCategoriaVegana(C.parseState(txt)); salvar(); recalcularEventos(); renderTudo(); aviso('Backup importado.'); }
       catch (err) { aviso(err.message); }
     }); });
     $('#d-eventos').addEventListener('change', function (e) { lerArquivo(e, function (txt) {

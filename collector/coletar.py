@@ -13,7 +13,7 @@ Uso:
   python3 collector/coletar.py --fixture tests/fixture-ticketmaster.json \
       --saida /tmp/eventos.json   # teste offline, sem rede e sem chave
 """
-import argparse, json, os, sys, unicodedata, urllib.parse, urllib.request
+import argparse, json, os, re, sys, unicodedata, urllib.parse, urllib.request
 from datetime import date, timedelta, datetime, timezone
 
 API = "https://app.ticketmaster.com/discovery/v2/events.json"
@@ -42,6 +42,8 @@ def chave_dedupe(ev):
 
 def mesclar_registros(manter, outro):
     copia = dict(manter)
+    if outro.get("categoryId") == "veganos":
+        copia["categoryId"] = "veganos"
     copia["sources"] = list(dict.fromkeys(x for x in (
         (manter.get("sources") or []) + [manter.get("source")] +
         (outro.get("sources") or []) + [outro.get("source")]) if x))
@@ -90,6 +92,16 @@ def _cidade_por_coordenadas(local):
                              key=lambda kv: (kv[1][0] - lat) ** 2 + (kv[1][1] - lon) ** 2)
     return nome if abs(clat - lat) < 0.6 and abs(clon - lon) < 0.6 else None
 
+def evento_vegano(item):
+    texto = normalizar(" ".join(str(item.get(k) or "") for k in ("name", "info", "pleaseNote")))
+    return bool(re.search(r"\b(?:vegan[oa]s?|vegan|veganismo)\b", texto))
+
+def municipio_rmsp(cidade, cidades):
+    nome = normalizar(cidade)
+    if nome == "embu":
+        nome = "embu das artes"
+    return bool(nome and nome in {normalizar(c) for c in cidades})
+
 def converter_tm(item, categoria="shows"):
     """Converte um evento da Discovery API para o esquema do Radar Cultural.
     Campos ausentes na API viram None — nunca são estimados."""
@@ -102,6 +114,8 @@ def converter_tm(item, categoria="shows"):
         return None
     locais = (item.get("_embedded") or {}).get("venues") or [{}]
     local = locais[0]
+    if categoria == "veganos" and (not evento_vegano(item) or not (local.get("city") or {}).get("name")):
+        return None  # confirmação explícita de tema e município; não inferir pela coordenada
     precos = item.get("priceRanges") or []
     status = (datas.get("status") or {}).get("code", "")
     mapa_status = {"onsale": "a-venda", "offsale": "esgotado",
@@ -163,10 +177,11 @@ def main():
         with open(args.config, encoding="utf-8") as f:
             config = json.load(f)
         for busca in config["buscas"]:
-            for cidade in config["cidades"]:
+            cidades = config["cidades_rmsp"] if busca.get("regiao") == "rmsp" else config["cidades"]
+            for cidade in cidades:
                 itens = buscar_tm(chave, busca["palavra"], cidade)
                 coletados += [e for e in (converter_tm(i, busca.get("categoria", "shows"))
-                                           for i in itens) if e]
+                                           for i in itens) if e and (busca.get("regiao") != "rmsp" or municipio_rmsp(e.get("city"), cidades))]
 
     # Preserva a curadoria manual existente e funde com o coletado (deduplicando).
     existentes = []
