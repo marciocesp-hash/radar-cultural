@@ -7,7 +7,7 @@ const C = require('../core.js');
 let n = 0;
 function ok(nome, fn) { fn(); n++; console.log('APROVADO  ' + nome); }
 
-const seed = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'eventos.json'), 'utf8'));
+const seed = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures', 'eventos-2026-12-17.json'), 'utf8'));
 const eventos = seed.events;
 const HOME = { lat: -23.4538, lon: -46.5333 };
 const NOW = '2026-12-17T15:00:00-03:00';

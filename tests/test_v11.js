@@ -1,11 +1,20 @@
 'use strict';
 const assert=require('node:assert/strict');
 const C=require('../core');
-const data=require('../data/eventos.json').events;
+const data=require('./fixtures/eventos-2026-12-17.json').events;
+const current=require('../data/eventos.json').events;
 let n=0;
 function test(name, fn){ fn(); n++; console.log('OK '+name); }
 const base={id:'a',title:'Peça — ato I',categoryId:'teatro',city:'São Paulo',venue:'Teatro A',startsAt:'2027-01-05T19:00:00-03:00',priceMin:20,source:'A',verifiedAt:'2026-12-17'};
 test('24 sessões da base intactas, 11 grupos',()=>{const g=C.groupEvents(C.dedupeEvents(data).events);assert.equal(g.length,11);assert.equal(g.flatMap(x=>x.sessions).length,24);assert.equal(g.find(x=>x.title.startsWith('Sandy e Junior')).sessions.length,12);assert.equal(g.find(x=>x.title==='Lollapalooza Brasil 2027').sessions.length,3);assert.deepEqual(g.flatMap(x=>x.sessions.map(e=>e.id)).sort(),data.map(e=>e.id).sort());});
+test('feed atual: IDs únicos e preservados sem contagem congelada',()=>{
+  const ids=current.map(e=>e.id);
+  assert.ok(ids.length>0 && ids.every(Boolean));
+  assert.equal(new Set(ids).size,ids.length);
+  const sessions=C.groupEvents(C.dedupeEvents(current).events).flatMap(x=>x.sessions);
+  const resulting=[...new Set(sessions.flatMap(C.eventIds))].sort();
+  assert.deepEqual(resulting,[...new Set(current.flatMap(C.eventIds))].sort());
+});
 test('dois horários na mesma data e mesma sala preservados',()=>assert.equal(C.dedupeEvents([base,{...base,id:'b',startsAt:'2027-01-05T21:00:00-03:00'}]).events.length,2));
 test('mesmo horário em locais ou cidades diferentes preservado',()=>assert.equal(C.dedupeEvents([base,{...base,id:'b',venue:'Teatro B'},{...base,id:'c',city:'Guarulhos'}]).events.length,3));
 test('títulos com subtítulos diferentes preservados',()=>assert.equal(C.dedupeEvents([base,{...base,id:'b',title:'Peça — ato II'}]).events.length,2));

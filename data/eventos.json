@@ -1002,8 +1002,38 @@
    "url": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis",
    "venue": "Estádio MorumBIS",
    "verifiedAt": "2026-12-17"
+  },
+  {
+   "id": "encontrovegano-feira-natal-2026-12-20",
+   "title": "Feira Vegana de Natal — Encontro Vegano",
+   "categoryId": "veganos",
+   "city": "São Paulo",
+   "venue": "Vila Mariana",
+   "address": "Rua Joaquim Távora, 605 – Vila Mariana",
+   "startsAt": "2026-12-20T12:00:00-03:00",
+   "endsAt": "2026-12-20T19:00:00-03:00",
+   "priceMin": 0,
+   "priceMax": 0,
+   "ticketStatus": "gratuito",
+   "status": "anunciado",
+   "online": false,
+   "organizer": "Encontro Vegano JMA",
+   "description": "Feira de gastronomia e produtos veganos, moda, cosméticos e arrecadação de ração e tampinhas. Entrada gratuita; consumo à parte. Anúncio em agenda cultural; não houve confirmação direta com o organizador.",
+   "source": "Viva a Cidade News (agenda cultural)",
+   "sources": [
+    "Viva a Cidade News (agenda cultural)"
+   ],
+   "url": "https://vivaacidadenews.com.br/events/feira-vegana-de-natal-vila-mariana/",
+   "verifiedAt": "2026-12-20",
+   "tags": [
+    "vegano",
+    "feira vegana",
+    "veganismo",
+    "Encontro Vegano",
+    "gratuito"
+   ]
   }
  ],
  "generatedAt": "2026-12-20T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 20/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 20/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa. Inclusão manual adicional em 20/12/2026: Feira Vegana de Natal (fonte indicada)."
 }

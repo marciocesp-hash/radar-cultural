@@ -38,6 +38,7 @@
   }
   function mergeEvent(keep, other, aliases) {
     var copy = Object.assign({}, keep);
+    if (other.categoryId === "veganos") copy.categoryId = "veganos";
     copy.sources = Array.from(new Set([].concat(keep.sources || [], keep.source || [], other.sources || [], other.source || []).filter(Boolean)));
     ['priceMin', 'priceMax', 'venue', 'address', 'url', 'description'].forEach(function (f) {
       if ((copy[f] == null || copy[f] === '') && other[f] != null && other[f] !== '') copy[f] = other[f];

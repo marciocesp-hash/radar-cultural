@@ -11,7 +11,7 @@
     ['astronomia', 'Astronomia e planetários'], ['museus', 'Museus e história'],
     ['feiras-livros', 'Feiras de livros'], ['palestras', 'Palestras e congressos'],
     ['espiritas', 'Eventos espíritas'], ['festivais', 'Festivais culturais'],
-    ['cinema', 'Cinema e mostras']
+    ['cinema', 'Cinema e mostras'], ['veganos', 'Eventos veganos']
   ];
   var STATUS_AGENDA = { interesse: 'Tenho interesse', pretendo: 'Pretendo ir',
     ingresso: 'Ingresso adquirido', compareci: 'Compareci', 'sem-interesse': 'Não tenho interesse' };
@@ -41,7 +41,7 @@
         { id: 'f-the-town', type: 'assunto', name: 'The Town', aliases: [] },
         { id: 'f-astronomia', type: 'palavra-chave', name: 'astronomia', aliases: ['planetário', 'telescópio'] }
       ],
-      saved: {}, feedback: {}, customEvents: [], importedEvents: [],
+      saved: {}, feedback: {}, customEvents: [], importedEvents: [], downloadedEvents: [],
       prefs: { city: 'Guarulhos', region: 'Grande São Paulo', radiusKm: 45,
         exclusions: ['k-pop'],
         notifications: { novosSeguidos: true, relevancia: true, aberturaVendas: true,
@@ -50,18 +50,30 @@
     };
   }
 
+  function incluirCategoriaVegana(s) {
+    if (!s.categories.some(function (c) { return c.id === 'veganos'; })) {
+      s.categories.push({ id: 'veganos', name: 'Eventos veganos', active: true, budget: null, custom: false });
+    }
+    return s;
+  }
+
   var state;
   try { state = JSON.parse(localStorage.getItem(CHAVE)) || estadoPadrao(); }
   catch (e) { state = estadoPadrao(); }
   if (!state.categories) state = estadoPadrao();
+  incluirCategoriaVegana(state);
 
   var eventos = [];
-  function recalcularEventos() {
+  function calcularEventos(dadosLocais) {
     var seed = (window.RADAR_SEED && window.RADAR_SEED.events) || [];
-    var todos = seed.concat(state.importedEvents || [], state.customEvents || []);
-    eventos = C.dedupeEvents(todos).events
+    // importedEvents includes legacy mixed records; preserve them without guessing provenance.
+    // A current feed record wins a verifiedAt tie against a legacy import of the same ID.
+    var todos = seed.concat(dadosLocais.importedEvents || [],
+      dadosLocais.downloadedEvents || [], dadosLocais.customEvents || []);
+    return C.dedupeEvents(todos).events
       .sort(function (a, b) { return new Date(a.startsAt) - new Date(b.startsAt); });
   }
+  function recalcularEventos() { eventos = calcularEventos(state); }
   function salvar() { localStorage.setItem(CHAVE, JSON.stringify(state)); }
   function $(s, el) { return (el || document).querySelector(s); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -438,7 +450,7 @@
       baixar('radar-cultural-backup.json', C.serializeState(state), 'application/json');
     });
     $('#d-importar').addEventListener('change', function (e) { lerArquivo(e, function (txt) {
-      try { state = C.parseState(txt); salvar(); recalcularEventos(); renderTudo(); aviso('Backup importado.'); }
+      try { state = incluirCategoriaVegana(C.parseState(txt)); salvar(); recalcularEventos(); renderTudo(); aviso('Backup importado.'); }
       catch (err) { aviso(err.message); }
     }); });
     $('#d-eventos').addEventListener('change', function (e) { lerArquivo(e, function (txt) {
@@ -470,18 +482,39 @@
       return;
     }
     aviso('Buscando data/eventos.json…');
-    fetch('data/eventos.json', { cache: 'no-store' }).then(function (r) {
+    var aplicado = false;
+    return fetch('data/eventos.json', { cache: 'no-store' }).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function (dados) {
-      var antes = eventos.length;
-      state.importedEvents = dados.events || [];
-      state.lastUpdate = new Date().toISOString();
-      salvar(); recalcularEventos(); renderTudo();
-      aviso('Atualizado: ' + eventos.length + ' eventos (' + (eventos.length - antes) + ' novos).');
+      if (!dados || !Array.isArray(dados.events) || !dados.events.every(function (e) {
+        return e && typeof e === 'object' && !Array.isArray(e) &&
+          typeof e.id === 'string' && e.id.trim() &&
+          typeof e.title === 'string' && e.title.trim() &&
+          typeof e.categoryId === 'string' && e.categoryId.trim() &&
+          typeof e.startsAt === 'string' && Number.isFinite(Date.parse(e.startsAt)) &&
+          (e.endsAt == null || (typeof e.endsAt === 'string' && Number.isFinite(Date.parse(e.endsAt)))) &&
+          (e.aliasIds == null || (Array.isArray(e.aliasIds) && e.aliasIds.every(function (id) { return typeof id === 'string'; })));
+      })) throw new Error('Formato do catálogo não reconhecido.');
+      var proximo = Object.assign({}, state, {
+        downloadedEvents: dados.events,
+        lastUpdate: new Date().toISOString()
+      });
+      var proximosEventos = calcularEventos(proximo);
+      var idsAntes = new Set(eventos.flatMap(C.eventIds));
+      var novos = proximosEventos.filter(function (e) {
+        return !C.eventIds(e).some(function (id) { return idsAntes.has(id); });
+      }).length;
+      localStorage.setItem(CHAVE, JSON.stringify(proximo));
+      state = proximo;
+      eventos = proximosEventos;
+      aplicado = true;
+      renderTudo();
+      aviso('Atualizado: ' + eventos.length + ' eventos (' + novos + ' novos).');
       notificarNovidades();
     }).catch(function (err) {
-      aviso('Não consegui atualizar (' + err.message + '). Os dados locais foram mantidos.');
+      aviso(aplicado ? 'Catálogo salvo. Não consegui concluir a exibição; recarregue a página.' :
+        'Não consegui atualizar (' + err.message + '). Os dados locais foram mantidos.');
     });
   }
   function notificarNovidades() {

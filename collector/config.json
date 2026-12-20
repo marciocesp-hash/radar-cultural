@@ -1,1 +1,89 @@
-{"buscas":[{"categoria":"shows","palavra":"Sandy"},{"categoria":"festivais","palavra":"Lollapalooza"},{"categoria":"festivais","palavra":"The Town"},{"categoria":"teatro","palavra":"teatro"},{"categoria":"musicais","palavra":"musical"}],"cidades":["Sao Paulo","Guarulhos"]}
+{
+  "buscas": [
+    {
+      "categoria": "shows",
+      "palavra": "Sandy"
+    },
+    {
+      "categoria": "festivais",
+      "palavra": "Lollapalooza"
+    },
+    {
+      "categoria": "festivais",
+      "palavra": "The Town"
+    },
+    {
+      "categoria": "teatro",
+      "palavra": "teatro"
+    },
+    {
+      "categoria": "musicais",
+      "palavra": "musical"
+    },
+    {
+      "categoria": "veganos",
+      "palavra": "vegano",
+      "regiao": "rmsp"
+    },
+    {
+      "categoria": "veganos",
+      "palavra": "vegana",
+      "regiao": "rmsp"
+    },
+    {
+      "categoria": "veganos",
+      "palavra": "vegan",
+      "regiao": "rmsp"
+    },
+    {
+      "categoria": "veganos",
+      "palavra": "veganismo",
+      "regiao": "rmsp"
+    }
+  ],
+  "cidades": [
+    "Sao Paulo",
+    "Guarulhos"
+  ],
+  "cidades_rmsp": [
+    "Arujá",
+    "Barueri",
+    "Biritiba Mirim",
+    "Caieiras",
+    "Cajamar",
+    "Carapicuíba",
+    "Cotia",
+    "Diadema",
+    "Embu das Artes",
+    "Embu-Guaçu",
+    "Ferraz de Vasconcelos",
+    "Francisco Morato",
+    "Franco da Rocha",
+    "Guararema",
+    "Guarulhos",
+    "Itapecerica da Serra",
+    "Itapevi",
+    "Itaquaquecetuba",
+    "Jandira",
+    "Juquitiba",
+    "Mairiporã",
+    "Mauá",
+    "Mogi das Cruzes",
+    "Osasco",
+    "Pirapora do Bom Jesus",
+    "Poá",
+    "Ribeirão Pires",
+    "Rio Grande da Serra",
+    "Salesópolis",
+    "Santa Isabel",
+    "Santana de Parnaíba",
+    "Santo André",
+    "São Bernardo do Campo",
+    "São Caetano do Sul",
+    "São Lourenço da Serra",
+    "São Paulo",
+    "Suzano",
+    "Taboão da Serra",
+    "Vargem Grande Paulista"
+  ]
+}
