@@ -18,3 +18,10 @@ O Muse é externo: sua tarefa não foi alterada por esta entrega. Aplicar a inst
 - 8 verificações Python anteriores e 10 verificações veganas aprovadas; filtro/deduplicação JS e migração em DOM simulado aprovados.
 - A suíte antiga tem pressupostos fixos sobre a base de 17/12; contra o catálogo vivo a verificação de pontuação por índice já falha na versão original, sem alterações. Não substituir o catálogo vivo para satisfazer esses testes.
 - Hashes Git do catálogo e seed idênticos ao main de referência. Sem teste no Android real, coleta online ou execução do Muse.
+
+## Fontes prioritárias solicitadas em 20/12/2026
+
+- Encontro Vegano JMA — Instagram https://www.instagram.com/encontrovegano/ (identificado no perfil institucional https://br.linkedin.com/company/encontro-vegano); Facebook https://www.facebook.com/encontrovegano/.
+- Vegnice Eventos Veganos — Instagram https://www.instagram.com/vegniceoficial/ (identificado pelo produtor em https://www.sympla.com.br/evento/feira-vegana-na-rua-augusta/3586966); Facebook https://www.facebook.com/Vegnice ; anúncios no Sympla e na Agenda Viva SP. A página histórica serve apenas como evidência de identificação, não como evento futuro.
+- Priorizar ambos os organizadores todas as rodadas, por nome e @, independentemente da disponibilidade de acesso ao Instagram. Quando houver bloqueio, consultar canais públicos alternativos e não contornar login ou restrições. Conferir data/ano, município, local e link específico da edição; não tomar post antigo como próximo evento. Registrar fonte efetivamente consultada, data da checagem e ausência de novos anúncios quando aplicável.
+- Em 20/12/2026, main ainda não incluía a categoria e o feed de 09h possuía 36 registros, nenhum com referência vegana. A configuração do Muse não foi alterada. Antes da integração, rebasear a candidata sobre main recente sem substituir catálogo ou seed mantidos pelo Muse.
