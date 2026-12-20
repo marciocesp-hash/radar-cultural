@@ -233,6 +233,36 @@
    "verifiedAt": "2026-12-17"
   },
   {
+   "address": "Rua Jacutinga, nº 432, Parque Jurema",
+   "artist": "Nuwance",
+   "categoryId": "shows",
+   "city": "Guarulhos",
+   "description": "Edição gratuita do Movimento Cultural na Arena Jurema, das 12h às 18h, com Nuwance às 17h, artistas locais, oficinas, circo, teatro, cinema e recreação infantil. Classificação livre, sem inscrição.",
+   "endsAt": "2026-12-20T18:00:00-03:00",
+   "id": "guarulhos-movimento-cultural-nuwance-2026-12-20",
+   "online": false,
+   "organizer": "PNAB - Política Nacional Aldir Blanc, com apoio da Secretaria de Cultura e Turismo de Guarulhos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Guarulhos Digital (divulgação do Movimento Cultural)",
+   "sources": [
+    "Guarulhos Digital (divulgação do Movimento Cultural)"
+   ],
+   "startsAt": "2026-12-20T12:00:00-03:00",
+   "status": "anunciado",
+   "tags": [
+    "gratuito",
+    "guarulhos",
+    "pagode",
+    "cultura popular"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Movimento Cultural — Nuwance (Arena Jurema, Guarulhos)",
+   "url": "https://www.guarulhosdigital.com.br/noticia/guarulhos/movimento-cultural-leva-programacao-gratuita-a-dois-bairros-de-guarulhos-e-valoriza-artistas-locais",
+   "venue": "Arena Jurema (Campo do Jurema)",
+   "verifiedAt": "2026-12-20"
+  },
+  {
    "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
    "categoryId": "astronomia",
    "city": "São Paulo",
@@ -312,6 +342,35 @@
    "url": "https://cfnoticias.com.br/o-que-a-ciencia-explica-sobre-a-estrela-de-belem-planetario-ibirapuera-desvenda-o-misterio-natalino/",
    "venue": "Planetário Ibirapuera",
    "verifiedAt": "2026-12-18"
+  },
+  {
+   "address": "Rua Alagoas, 903, Higienópolis",
+   "categoryId": "musicais",
+   "city": "São Paulo",
+   "description": "Musical brasileiro inédito inspirado em A Tempestade, de Shakespeare, ambientado na Floresta Amazônica. Temporada de 23/01 a 07/03/2027: sábados às 15h e 18h, domingos às 17h. Duração de 1h15, classificação livre. Preço mínimo é meia do mezanino/balcão; máximo é inteira da plateia.",
+   "endsAt": "2027-03-07T17:00:00-03:00",
+   "id": "encanto-da-amazonia-musical-faap-2027-01-23",
+   "online": false,
+   "organizer": "Teatro FAAP / Everybody Entretenimento",
+   "priceMax": 120,
+   "priceMin": 25,
+   "source": "Teatro FAAP (página oficial)",
+   "sources": [
+    "Teatro FAAP (página oficial)"
+   ],
+   "startsAt": "2027-01-23T15:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "musical",
+    "teatro",
+    "família",
+    "brasileiro"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Encanto da Amazônia — O Musical (Teatro FAAP)",
+   "url": "https://www.faap.br/teatro/peca/encanto-da-amazonia-o-musical/",
+   "venue": "Teatro FAAP",
+   "verifiedAt": "2026-12-20"
   },
   {
    "address": "Av. Senador Teotônio Vilela, 261, Interlagos",
@@ -583,6 +642,34 @@
    "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-junior&utm_medium=affiliate",
    "venue": "Allianz Parque",
    "verifiedAt": "2026-12-17"
+  },
+  {
+   "address": "Rua Gibraltar, 346, Santo Amaro",
+   "artist": "Thrice",
+   "categoryId": "shows",
+   "city": "São Paulo",
+   "description": "Segunda passagem da banda californiana de post-hardcore pelo Brasil, abrindo a Latin America Tour 2027. Abertura da casa às 18h; classificação 18 anos. Venda aberta em 16/12/2026 pela 101 Tickets; preços não informados nas fontes consultadas.",
+   "id": "thrice-sp-2027-07-24",
+   "online": false,
+   "organizer": "Solid Music Entertainment",
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Imprensa especializada sobre o anúncio oficial (Solid Music Entertainment); venda na 101 Tickets",
+   "sources": [
+    "Imprensa especializada sobre o anúncio oficial (Solid Music Entertainment)"
+   ],
+   "startsAt": "2027-07-24T18:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "rock",
+    "post-hardcore",
+    "internacional"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Thrice — Latin America Tour 2027 (São Paulo)",
+   "url": "https://101tickets.com.br/events/details/Thrice-Sao-Paulo",
+   "venue": "VIP Station",
+   "verifiedAt": "2026-12-20"
   },
   {
    "address": null,
@@ -859,6 +946,6 @@
    "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-19T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 19/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-20T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 20/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
