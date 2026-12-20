@@ -519,6 +519,36 @@
    "verifiedAt": "2026-12-19"
   },
   {
+   "address": "Avenida Olavo Fontoura, 1.209, Santana",
+   "artist": "LiSA",
+   "categoryId": "festivais",
+   "city": "São Paulo",
+   "description": "Festival de 01 a 04/07/2027 no Distrito Anhembi; LiSA, cantora japonesa de temas de Demon Slayer e Sword Art Online, faz o primeiro show no Brasil, em dia e horário ainda não divulgados. Venda a partir de 08/01/2027 às 12h pela Ticket360; valores ainda não publicados.",
+   "endsAt": "2027-07-04T23:59:00-03:00",
+   "id": "anime-friends-2027-lisa",
+   "online": false,
+   "organizer": "Anime Friends / Maru Division",
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Imprensa sobre o anúncio oficial do Anime Friends (18/12/2026)",
+   "sources": [
+    "Imprensa sobre o anúncio oficial do Anime Friends (18/12/2026)"
+   ],
+   "startsAt": "2027-07-01T12:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "festival",
+    "anime",
+    "j-pop",
+    "internacional"
+   ],
+   "ticketStatus": "em-breve",
+   "title": "Anime Friends 2027 — LiSA (primeiro show no Brasil)",
+   "url": "https://www.vagalume.com.br/news/2026/12/19/voz-de-temas-de-demon-slayer-e-sword-art-online-lisa-fara-primeiro-show-no-brasil.html",
+   "venue": "Distrito Anhembi",
+   "verifiedAt": "2026-12-20"
+  },
+  {
    "address": null,
    "artist": "Sandy & Junior",
    "categoryId": "shows",
@@ -859,6 +889,34 @@
    "url": "https://ticketmaster.evyy.net/c/1815238/2127876/27025?u=https%3A%2F%2Fwww.ticketmaster.com.br%2Fevent%2Fvg-sandy-e-junior-morumbis&utm_medium=affiliate",
    "venue": "MorumBis",
    "verifiedAt": "2026-12-17"
+  },
+  {
+   "address": "Rua Vergueiro, 2676",
+   "artist": "Omnium Gatherum",
+   "categoryId": "shows",
+   "city": "São Paulo",
+   "description": "Estreia no Brasil da banda finlandesa de death metal melódico, na turnê latino-americana de 30 anos. Abertura das portas às 19h. Preço exibido é o valor único da página oficial de venda; meia-entrada e taxas não detalhadas nela.",
+   "id": "omnium-gatherum-sp-2027-09-26",
+   "online": false,
+   "organizer": "LBN Agency",
+   "priceMax": 90,
+   "priceMin": 90,
+   "source": "Ingressos LBN (página oficial de venda)",
+   "sources": [
+    "Ingressos LBN (página oficial de venda)"
+   ],
+   "startsAt": "2027-09-26T19:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "metal",
+    "death metal melódico",
+    "internacional"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Omnium Gatherum — estreia no Brasil (São Paulo)",
+   "url": "https://ingressoslbn.com/144/omnium-gatherum-sao-paulo/",
+   "venue": "Jai Club",
+   "verifiedAt": "2026-12-20"
   },
   {
    "address": "Praça Roberto Gomes Pedrosa, 1, Morumbi",
