@@ -1,6 +1,64 @@
 {
  "events": [
   {
+   "address": "Avenida Pedro Álvares Cabral, 5300, Vila Mariana (Portões 9 e 10)",
+   "categoryId": "festivais",
+   "city": "São Paulo",
+   "description": "Circuito natalino gratuito com árvore de 57 metros (visitação interna das 19h às 23h), Show do Lago diariamente às 19h30, 20h30 e 21h30, Biblioteca do Papai Noel e música aos sábados. Em 24 e 31/12, apenas a iluminação da árvore, sem as demais atrações.",
+   "endsAt": "2027-01-03T23:00:00-03:00",
+   "id": "natal-do-ibira-2026",
+   "online": false,
+   "organizer": "Urbia / Parque Ibirapuera",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Parque Ibirapuera (site oficial)",
+   "sources": [
+    "Parque Ibirapuera (site oficial)"
+   ],
+   "startsAt": "2026-12-05T19:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "natal",
+    "gratuito",
+    "família",
+    "ibirapuera"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Natal do Ibira 2026 (Parque Ibirapuera)",
+   "url": "https://www.parquedoibirapuera.org/arvore-de-natal-do-ibirapuera-abre-neste-sabado-em-sp/",
+   "venue": "Parque Ibirapuera",
+   "verifiedAt": "2026-12-21"
+  },
+  {
+   "address": "Avenida Paulo Faccini, s/nº, Centro",
+   "categoryId": "festivais",
+   "city": "Guarulhos",
+   "description": "Programação natalina gratuita no Bosque Maia e na Av. Paulo Faccini, com decoração temática, apresentações musicais, atrações infantis, parque de diversões e Vila Gastronômica. Funcionamento de terça a sexta, das 17h às 22h, e de sábado a segunda, das 11h às 22h; sem funcionamento em 24 e 31/12. Classificação livre.",
+   "endsAt": "2027-01-10T22:00:00-03:00",
+   "id": "guarulhos-natal-no-bosque-maia-2026",
+   "online": false,
+   "organizer": "Secretaria de Cultura e Turismo de Guarulhos / Espaço Inter Eventos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Prefeitura de Guarulhos (página oficial)",
+   "sources": [
+    "Prefeitura de Guarulhos (página oficial)"
+   ],
+   "startsAt": "2026-12-11T17:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "natal",
+    "gratuito",
+    "guarulhos",
+    "família"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Natal no Bosque Maia (Guarulhos)",
+   "url": "https://www.guarulhos.sp.gov.br/artigo/bosque-maia-apresenta-decoracao-iluminada-shows-e-atracoes-gratuitas-para-toda-familia-0",
+   "venue": "Bosque Maia",
+   "verifiedAt": "2026-12-21"
+  },
+  {
    "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
    "categoryId": "astronomia",
    "city": "São Paulo",
@@ -263,6 +321,36 @@
    "verifiedAt": "2026-12-20"
   },
   {
+   "address": "Rua Joaquim Távora, 605 – Vila Mariana",
+   "categoryId": "veganos",
+   "city": "São Paulo",
+   "description": "Feira de gastronomia e produtos veganos, moda, cosméticos e arrecadação de ração e tampinhas. Entrada gratuita; consumo à parte. Anúncio em agenda cultural; não houve confirmação direta com o organizador.",
+   "endsAt": "2026-12-20T19:00:00-03:00",
+   "id": "encontrovegano-feira-natal-2026-12-20",
+   "online": false,
+   "organizer": "Encontro Vegano JMA",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Viva a Cidade News (agenda cultural)",
+   "sources": [
+    "Viva a Cidade News (agenda cultural)"
+   ],
+   "startsAt": "2026-12-20T12:00:00-03:00",
+   "status": "anunciado",
+   "tags": [
+    "vegano",
+    "feira vegana",
+    "veganismo",
+    "Encontro Vegano",
+    "gratuito"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Feira Vegana de Natal — Encontro Vegano",
+   "url": "https://vivaacidadenews.com.br/events/feira-vegana-de-natal-vila-mariana/",
+   "venue": "Vila Mariana",
+   "verifiedAt": "2026-12-20"
+  },
+  {
    "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
    "categoryId": "astronomia",
    "city": "São Paulo",
@@ -490,7 +578,7 @@
    "artist": "Alabama Shakes, Justice (DJ set), Beth Gibbons, James Blake, Caroline Polachek, Emicida e mais",
    "categoryId": "festivais",
    "city": "São Paulo",
-   "description": "5ª edição, 30 atrações em quatro espaços. C6 Jazz no Auditório Ibirapuera em 20 e 21/05 (portões 18h, atrações 20h); palcos externos em 22 e 23/05 a partir das 13h. Pré-venda C6 Bank de 18/12 às 12h até 19/12 às 23h59, com 20% de desconto no cartão do banco; venda geral online a partir de 20/12/2026 às 12h pela Eventim e bilheteria física a partir de 22/12. Preço mínimo é meia do C6 Jazz; máximo é passaporte inteiro dos palcos externos.",
+   "description": "5ª edição, 30 atrações em quatro espaços. C6 Jazz no Auditório Ibirapuera em 20 e 21/05 (portões 18h, atrações 20h); palcos externos em 22 e 23/05 a partir das 13h. Pré-venda C6 Bank de 18/12 às 12h até 19/12 às 23h59, com 20% de desconto no cartão do banco; venda geral online aberta em 20/12/2026 às 12h pela Eventim; bilheteria física a partir de 22/12. Preço mínimo é meia do C6 Jazz; máximo é passaporte inteiro dos palcos externos.",
    "endsAt": "2027-05-23T23:59:00-03:00",
    "id": "c6-fest-2027",
    "lat": -23.587,
@@ -512,11 +600,11 @@
     "eletrônica",
     "internacional"
    ],
-   "ticketStatus": "pre-venda",
+   "ticketStatus": "a-venda",
    "title": "C6 Fest 2027",
    "url": "https://www.eventim.com.br/campaign/c6fest-1",
    "venue": "Parque Ibirapuera",
-   "verifiedAt": "2026-12-19"
+   "verifiedAt": "2026-12-21"
   },
   {
    "address": "Avenida Olavo Fontoura, 1.209, Santana",
@@ -1002,38 +1090,8 @@
    "url": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis",
    "venue": "Estádio MorumBIS",
    "verifiedAt": "2026-12-17"
-  },
-  {
-   "id": "encontrovegano-feira-natal-2026-12-20",
-   "title": "Feira Vegana de Natal — Encontro Vegano",
-   "categoryId": "veganos",
-   "city": "São Paulo",
-   "venue": "Vila Mariana",
-   "address": "Rua Joaquim Távora, 605 – Vila Mariana",
-   "startsAt": "2026-12-20T12:00:00-03:00",
-   "endsAt": "2026-12-20T19:00:00-03:00",
-   "priceMin": 0,
-   "priceMax": 0,
-   "ticketStatus": "gratuito",
-   "status": "anunciado",
-   "online": false,
-   "organizer": "Encontro Vegano JMA",
-   "description": "Feira de gastronomia e produtos veganos, moda, cosméticos e arrecadação de ração e tampinhas. Entrada gratuita; consumo à parte. Anúncio em agenda cultural; não houve confirmação direta com o organizador.",
-   "source": "Viva a Cidade News (agenda cultural)",
-   "sources": [
-    "Viva a Cidade News (agenda cultural)"
-   ],
-   "url": "https://vivaacidadenews.com.br/events/feira-vegana-de-natal-vila-mariana/",
-   "verifiedAt": "2026-12-20",
-   "tags": [
-    "vegano",
-    "feira vegana",
-    "veganismo",
-    "Encontro Vegano",
-    "gratuito"
-   ]
   }
  ],
- "generatedAt": "2026-12-20T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 20/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa. Inclusão manual adicional em 20/12/2026: Feira Vegana de Natal (fonte indicada)."
+ "generatedAt": "2026-12-21T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 21/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
