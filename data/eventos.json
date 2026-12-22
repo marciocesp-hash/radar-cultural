@@ -1,6 +1,39 @@
 {
  "events": [
   {
+   "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
+   "artist": "Flávio Cerqueira",
+   "categoryId": "exposicoes-arte",
+   "city": "Guarulhos",
+   "description": "Exposição gratuita com 24 obras e elementos do processo de criação do escultor (estudos, moldes, ferramentas e fotografias), com curadoria de Sylvia Monasterios; primeira individual do artista em Guarulhos e numa unidade do Sesc SP. Em cartaz de 04/11/2026 a 30/05/2027: terça a sexta 9h–21h, sábado 9h–20h, domingos e feriados 9h–18h. Classificação livre; recursos de acessibilidade incluem mapa tátil, audioguia e textos em Libras.",
+   "endsAt": "2027-05-30T18:00:00-03:00",
+   "id": "sesc-gru-flavio-cerqueira-tempo-das-coisas-2026",
+   "lat": -23.455,
+   "lon": -46.548,
+   "online": false,
+   "organizer": "Sesc Guarulhos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Guarulhos Cultural (divulgação da mostra no Sesc Guarulhos)",
+   "sources": [
+    "Guarulhos Cultural (divulgação da mostra no Sesc Guarulhos)"
+   ],
+   "startsAt": "2026-11-04T09:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "escultura",
+    "sesc",
+    "gratuito",
+    "guarulhos"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Flávio Cerqueira | O Tempo das Coisas (Sesc Guarulhos)",
+   "url": "https://guarulhoscultural.com.br/entre-a-ideia-e-a-escultura-flavio-cerqueira-revela-seu-processo-de-criacao-em-mostra-no-sesc-guarulhos/",
+   "venue": "Sesc Guarulhos",
+   "verifiedAt": "2026-12-22"
+  },
+  {
    "address": "Avenida Pedro Álvares Cabral, 5300, Vila Mariana (Portões 9 e 10)",
    "categoryId": "festivais",
    "city": "São Paulo",
@@ -1092,6 +1125,6 @@
    "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-21T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 21/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-22T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 22/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
