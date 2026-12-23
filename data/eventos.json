@@ -34,6 +34,154 @@
    "verifiedAt": "2026-12-22"
   },
   {
+   "address": "Avenida Paulista, 1578, Bela Vista",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Coletiva internacional do ciclo Histórias latino-americanas do MASP, ocupando cinco andares do Edifício Pietro Maria Bardi, com obras de artistas de 20 países. Em cartaz de 04/09/2026 a 31/01/2027. Ingresso dá acesso às exposições do dia nos dois prédios; entrada gratuita às terças e às sextas a partir das 18h, com agendamento online. Pessoas com deficiência e um acompanhante não pagam.",
+   "endsAt": "2027-01-31T18:00:00-03:00",
+   "id": "masp-historias-latino-americanas-2026",
+   "online": false,
+   "organizer": "MASP",
+   "priceMax": 85,
+   "priceMin": 42,
+   "source": "MASP (programação oficial 2026)",
+   "sources": [
+    "MASP (programação oficial 2026)"
+   ],
+   "startsAt": "2026-09-04T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "masp",
+    "arte latino-americana"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Histórias latino-americanas (MASP)",
+   "url": "https://masp.org.br/programacao-anual-2026",
+   "venue": "MASP — Edifício Pietro Maria Bardi",
+   "verifiedAt": "2026-12-23"
+  },
+  {
+   "address": "Praça da Luz, 2, Bom Retiro",
+   "artist": "Ismael Nery",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Exposição com cerca de 230 obras do modernista brasileiro Ismael Nery (1900–1934), na Pina Luz. Em cartaz de 05/09/2026 a 31/01/2027, quarta a segunda das 10h às 18h (entrada até 17h); gratuito aos sábados e no segundo domingo do mês. Ingresso vale para os três prédios da Pinacoteca no mesmo dia. Classificação 12 anos.",
+   "endsAt": "2027-01-31T18:00:00-03:00",
+   "id": "pinacoteca-ismael-nery-armadilha-moderna-2026",
+   "online": false,
+   "organizer": "Pinacoteca de São Paulo",
+   "priceMax": 40,
+   "priceMin": 20,
+   "source": "Pinacoteca de São Paulo (página oficial da exposição)",
+   "sources": [
+    "Pinacoteca de São Paulo (página oficial da exposição)"
+   ],
+   "startsAt": "2026-09-05T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "modernismo",
+    "pinacoteca",
+    "arte brasileira"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Ismael Nery: armadilha moderna (Pinacoteca)",
+   "url": "https://pinacoteca.org.br/en/programacao/exposicoes/ismael-nery-armadilha-moderna/",
+   "venue": "Pinacoteca de São Paulo — Pina Luz",
+   "verifiedAt": "2026-12-23"
+  },
+  {
+   "address": "Avenida Europa, 158, Jardim Europa",
+   "artist": "Marília Mendonça",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Exposição imersiva de cerca de 1.000 m² sobre a trajetória de Marília Mendonça, com objetos pessoais, figurinos e instalações audiovisuais. Temporada prorrogada até 25/01/2027. Terça a sexta 10h–19h, sábado 10h–20h, domingo e feriado 10h–18h. Gratuidade às terças (exceto feriados) mediante retirada presencial; ingresso família de quarta a sexta na bilheteria. Classificação livre.",
+   "endsAt": "2027-01-25T18:00:00-03:00",
+   "id": "mis-marilia-mendonca-sentimento-louco-2026",
+   "online": false,
+   "organizer": "MIS — Museu da Imagem e do Som",
+   "priceMax": 50,
+   "priceMin": 25,
+   "source": "MIS (agenda oficial) e Agência SP (prorrogação)",
+   "sources": [
+    "MIS (agenda oficial)",
+    "Agência SP (prorrogação até 25/01/2027)"
+   ],
+   "startsAt": "2026-10-09T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "mis",
+    "música brasileira",
+    "imersiva"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Marília Mendonça – Sentimento Louco (MIS)",
+   "url": "https://www.agenciasp.sp.gov.br/cultura/mis-exposicao-marilia-mendonca/",
+   "venue": "MIS — Museu da Imagem e do Som",
+   "verifiedAt": "2026-12-23"
+  },
+  {
+   "address": "Av. Faria Lima, 201 (entrada pela Rua Coropés, 88), Pinheiros",
+   "artist": "Tomie Ohtake",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Retrospectiva dos 25 anos do Instituto Tomie Ohtake, com cerca de 150 itens (pinturas, gravuras, esculturas e documentos de arquivo) de mais de seis décadas de produção da artista. Em cartaz de 18/11/2026 a 21/02/2027, terça a domingo das 11h às 19h (última entrada às 18h). Entrada gratuita todos os dias.",
+   "endsAt": "2027-02-21T19:00:00-03:00",
+   "id": "tomie-ohtake-o-sol-daqui-2026",
+   "online": false,
+   "organizer": "Instituto Tomie Ohtake",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Instituto Tomie Ohtake (programação oficial)",
+   "sources": [
+    "Instituto Tomie Ohtake (programação oficial)"
+   ],
+   "startsAt": "2026-11-18T11:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "tomie ohtake",
+    "gratuito",
+    "retrospectiva"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Tomie Ohtake – O sol daqui (Instituto Tomie Ohtake)",
+   "url": "https://www.institutotomieohtake.org.br/programacao/",
+   "venue": "Instituto Tomie Ohtake",
+   "verifiedAt": "2026-12-23"
+  },
+  {
+   "address": "Avenida Paulista, 149, Bela Vista",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Exposição gratuita sobre arte e inteligência artificial, com 27 obras de 30 artistas e um coletivo, no primeiro andar e nos dois subsolos do Itaú Cultural. Visitação de 03/12/2026 a 07/03/2027: terça a sábado 11h–20h, domingo e feriado 11h–19h. Seis trabalhos audiovisuais também estão na Itaú Cultural Play.",
+   "endsAt": "2027-03-07T19:00:00-03:00",
+   "id": "itau-cultural-entrecodigos-ia-2026",
+   "online": false,
+   "organizer": "Itaú Cultural",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Itaú Cultural (página oficial)",
+   "sources": [
+    "Itaú Cultural (página oficial)"
+   ],
+   "startsAt": "2026-12-03T11:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "inteligência artificial",
+    "gratuito",
+    "arte e tecnologia"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Entrecódigos: imaginação e realidade na era da IA (Itaú Cultural)",
+   "url": "https://www.itaucultural.org.br/secoes/agenda/entrecodigos-coloca-arte-e-inteligencia-artificial-em-dialogo-no-itau-cultural",
+   "venue": "Itaú Cultural",
+   "verifiedAt": "2026-12-23"
+  },
+  {
    "address": "Avenida Pedro Álvares Cabral, 5300, Vila Mariana (Portões 9 e 10)",
    "categoryId": "festivais",
    "city": "São Paulo",
@@ -1125,6 +1273,6 @@
    "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-22T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 22/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-23T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 23/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
