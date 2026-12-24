@@ -1,39 +1,6 @@
 {
  "events": [
   {
-   "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
-   "artist": "Flávio Cerqueira",
-   "categoryId": "exposicoes-arte",
-   "city": "Guarulhos",
-   "description": "Exposição gratuita com 24 obras e elementos do processo de criação do escultor (estudos, moldes, ferramentas e fotografias), com curadoria de Sylvia Monasterios; primeira individual do artista em Guarulhos e numa unidade do Sesc SP. Em cartaz de 04/11/2026 a 30/05/2027: terça a sexta 9h–21h, sábado 9h–20h, domingos e feriados 9h–18h. Classificação livre; recursos de acessibilidade incluem mapa tátil, audioguia e textos em Libras.",
-   "endsAt": "2027-05-30T18:00:00-03:00",
-   "id": "sesc-gru-flavio-cerqueira-tempo-das-coisas-2026",
-   "lat": -23.455,
-   "lon": -46.548,
-   "online": false,
-   "organizer": "Sesc Guarulhos",
-   "priceMax": 0,
-   "priceMin": 0,
-   "source": "Guarulhos Cultural (divulgação da mostra no Sesc Guarulhos)",
-   "sources": [
-    "Guarulhos Cultural (divulgação da mostra no Sesc Guarulhos)"
-   ],
-   "startsAt": "2026-11-04T09:00:00-03:00",
-   "status": "confirmado",
-   "tags": [
-    "exposição",
-    "escultura",
-    "sesc",
-    "gratuito",
-    "guarulhos"
-   ],
-   "ticketStatus": "gratuito",
-   "title": "Flávio Cerqueira | O Tempo das Coisas (Sesc Guarulhos)",
-   "url": "https://guarulhoscultural.com.br/entre-a-ideia-e-a-escultura-flavio-cerqueira-revela-seu-processo-de-criacao-em-mostra-no-sesc-guarulhos/",
-   "venue": "Sesc Guarulhos",
-   "verifiedAt": "2026-12-22"
-  },
-  {
    "address": "Avenida Paulista, 1578, Bela Vista",
    "categoryId": "exposicoes-arte",
    "city": "São Paulo",
@@ -92,6 +59,36 @@
    "verifiedAt": "2026-12-23"
   },
   {
+   "address": "Av. Casa Verde, 327, Jardim São Bento",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Exposição gratuita que recupera trajetórias de mulheres na arte e na ciência (Hipátia, Rosalind Franklin, Nise da Silveira, Sueli Carneiro, entre outras), com fósseis e objetos de acervo científico no galpão do Sesc Casa Verde. De 12/09/2026 a 31/01/2027; terça a sexta 10h–19h, sábados, domingos e feriados 10h–18h.",
+   "endsAt": "2027-01-31T18:00:00-03:00",
+   "id": "sesc-casa-verde-nos-arte-ciencia-mulheres-2027",
+   "online": false,
+   "organizer": "Sesc Casa Verde / Estúdio M'Baraká",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Divulgação do Sesc São Paulo (exposições gratuitas nas férias)",
+   "sources": [
+    "Divulgação do Sesc São Paulo (exposições gratuitas nas férias)"
+   ],
+   "startsAt": "2026-09-12T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "sesc",
+    "gratuito",
+    "mulheres",
+    "ciência"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Nós – Arte e Ciência por Mulheres (Sesc Casa Verde)",
+   "url": "https://www.pegadica.com.br/sesc-sao-paulo-convida-o-publico-a-explorar-sua-programacao-de-exposicoes-gratuitas-nas-ferias",
+   "venue": "Sesc Casa Verde",
+   "verifiedAt": "2026-12-24"
+  },
+  {
    "address": "Avenida Europa, 158, Jardim Europa",
    "artist": "Marília Mendonça",
    "categoryId": "exposicoes-arte",
@@ -121,6 +118,39 @@
    "url": "https://www.agenciasp.sp.gov.br/cultura/mis-exposicao-marilia-mendonca/",
    "venue": "MIS — Museu da Imagem e do Som",
    "verifiedAt": "2026-12-23"
+  },
+  {
+   "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
+   "artist": "Flávio Cerqueira",
+   "categoryId": "exposicoes-arte",
+   "city": "Guarulhos",
+   "description": "Exposição gratuita com 24 obras e elementos do processo de criação do escultor (estudos, moldes, ferramentas e fotografias), com curadoria de Sylvia Monasterios; primeira individual do artista em Guarulhos e numa unidade do Sesc SP. Em cartaz de 04/11/2026 a 30/05/2027: terça a sexta 9h–21h, sábado 9h–20h, domingos e feriados 9h–18h. Classificação livre; recursos de acessibilidade incluem mapa tátil, audioguia e textos em Libras.",
+   "endsAt": "2027-05-30T18:00:00-03:00",
+   "id": "sesc-gru-flavio-cerqueira-tempo-das-coisas-2026",
+   "lat": -23.455,
+   "lon": -46.548,
+   "online": false,
+   "organizer": "Sesc Guarulhos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Guarulhos Cultural (divulgação da mostra no Sesc Guarulhos)",
+   "sources": [
+    "Guarulhos Cultural (divulgação da mostra no Sesc Guarulhos)"
+   ],
+   "startsAt": "2026-11-04T09:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "escultura",
+    "sesc",
+    "gratuito",
+    "guarulhos"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Flávio Cerqueira | O Tempo das Coisas (Sesc Guarulhos)",
+   "url": "https://guarulhoscultural.com.br/entre-a-ideia-e-a-escultura-flavio-cerqueira-revela-seu-processo-de-criacao-em-mostra-no-sesc-guarulhos/",
+   "venue": "Sesc Guarulhos",
+   "verifiedAt": "2026-12-22"
   },
   {
    "address": "Av. Faria Lima, 201 (entrada pela Rua Coropés, 88), Pinheiros",
@@ -586,6 +616,35 @@
    "verifiedAt": "2026-12-18"
   },
   {
+   "address": "Av. Luiz Dumont Villares, 579, Santana",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Exposição gratuita com 18 obras do Acervo Sesc de Arte que passaram pela Bienal Naïfs do Brasil, organizadas em seis eixos (Corpos, Cotidianos, Lutas, Naturezas, Ritos e Trabalhos). Em cartaz até 25/01/2027 (data de abertura não informada na divulgação consultada); terça a sexta 9h–20h, sábado 10h–19h, domingos e feriados 10h–17h.",
+   "endsAt": "2027-01-25T17:00:00-03:00",
+   "id": "sesc-santana-trocas-e-olhares-2-2027",
+   "online": false,
+   "organizer": "Sesc Santana",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Divulgação do Sesc São Paulo (exposições gratuitas nas férias)",
+   "sources": [
+    "Divulgação do Sesc São Paulo (exposições gratuitas nas férias)"
+   ],
+   "startsAt": "2026-12-24T09:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "sesc",
+    "gratuito",
+    "arte naïf"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Trocas e Olhares 2: Acervo Sesc de Arte (Sesc Santana)",
+   "url": "https://www.pegadica.com.br/sesc-sao-paulo-convida-o-publico-a-explorar-sua-programacao-de-exposicoes-gratuitas-nas-ferias",
+   "venue": "Sesc Santana",
+   "verifiedAt": "2026-12-24"
+  },
+  {
    "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
    "categoryId": "astronomia",
    "city": "São Paulo",
@@ -611,6 +670,34 @@
    "url": "https://cfnoticias.com.br/o-que-a-ciencia-explica-sobre-a-estrela-de-belem-planetario-ibirapuera-desvenda-o-misterio-natalino/",
    "venue": "Planetário Ibirapuera",
    "verifiedAt": "2026-12-18"
+  },
+  {
+   "address": "Rua Luiz Silvestri, s/nº, Bom Clima",
+   "categoryId": "cinema",
+   "city": "Guarulhos",
+   "description": "Sessão gratuita de cinema na biblioteca municipal (25 vagas), classificação 10 anos. Inscrição pelo site de atividades culturais da Prefeitura. Filme não informado na divulgação oficial.",
+   "id": "cinebiblioteca-gracinda-2027-01-15",
+   "online": false,
+   "organizer": "Secretaria de Cultura e Turismo de Guarulhos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Prefeitura de Guarulhos (página oficial)",
+   "sources": [
+    "Prefeitura de Guarulhos (página oficial)"
+   ],
+   "startsAt": "2027-01-15T14:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "cinema",
+    "biblioteca",
+    "gratuito",
+    "guarulhos"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Cinebiblioteca — Biblioteca Gracinda dos Anjos de Sá Domingues",
+   "url": "https://atividadesculturais.guarulhos.sp.gov.br/",
+   "venue": "Biblioteca Gracinda dos Anjos de Sá Domingues",
+   "verifiedAt": "2026-12-24"
   },
   {
    "address": "Rua Alagoas, 903, Higienópolis",
@@ -640,6 +727,34 @@
    "url": "https://www.faap.br/teatro/peca/encanto-da-amazonia-o-musical/",
    "venue": "Teatro FAAP",
    "verifiedAt": "2026-12-20"
+  },
+  {
+   "address": "Rua Mesquita, nº 103, Cidade Seródio",
+   "categoryId": "cinema",
+   "city": "Guarulhos",
+   "description": "Sessão gratuita de cinema na biblioteca municipal (40 vagas), classificação 10 anos. Inscrição pelo site de atividades culturais da Prefeitura. Filme não informado na divulgação oficial.",
+   "id": "cinebiblioteca-serodio-2027-01-29",
+   "online": false,
+   "organizer": "Secretaria de Cultura e Turismo de Guarulhos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Prefeitura de Guarulhos (página oficial)",
+   "sources": [
+    "Prefeitura de Guarulhos (página oficial)"
+   ],
+   "startsAt": "2027-01-29T14:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "cinema",
+    "biblioteca",
+    "gratuito",
+    "guarulhos"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Cinebiblioteca — Biblioteca Cidade Seródio",
+   "url": "https://atividadesculturais.guarulhos.sp.gov.br/",
+   "venue": "Biblioteca Cidade Seródio",
+   "verifiedAt": "2026-12-24"
   },
   {
    "address": "Av. Senador Teotônio Vilela, 261, Interlagos",
@@ -1273,6 +1388,6 @@
    "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-23T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 23/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-24T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 24/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
