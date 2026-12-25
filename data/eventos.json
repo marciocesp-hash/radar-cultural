@@ -153,6 +153,36 @@
    "verifiedAt": "2026-12-22"
   },
   {
+   "address": "Avenida Paulista, 52, Bela Vista",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Exposição gratuita no térreo da Japan House São Paulo sobre a história da comunicação visual que ganhou força nos Jogos Olímpicos de Tóquio de 1964, com concepção de Daigo Daikoku, 26 pictogramas criados a partir de desenhos de jovens paulistanos e mesa de luz interativa. Em cartaz de 17/11/2026 a 25/04/2027: terça a sexta 10h–18h, sábados, domingos e feriados 10h–19h, fechado às segundas. Visitas mediadas gratuitas em janeiro (2, 3, 5, 7, 19, 21, 26, 28, 30 e 31/01, às 11h), com fones de ouvido para conforto sensorial em datas selecionadas.",
+   "endsAt": "2027-04-25T19:00:00-03:00",
+   "id": "japan-house-pictogramas-2026",
+   "online": false,
+   "organizer": "Japan House São Paulo",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Japan House São Paulo (página oficial da exposição e visitas mediadas de janeiro)",
+   "sources": [
+    "Japan House São Paulo (página oficial da exposição e visitas mediadas de janeiro)"
+   ],
+   "startsAt": "2026-11-17T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "japan house",
+    "gratuito",
+    "design",
+    "acessibilidade"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Pictogramas – Japão em símbolos (Japan House São Paulo)",
+   "url": "https://japanhousesp.com.br/exposicao/pictogramas-japao-em-simbolos/",
+   "venue": "Japan House São Paulo",
+   "verifiedAt": "2026-12-25"
+  },
+  {
    "address": "Av. Faria Lima, 201 (entrada pela Rua Coropés, 88), Pinheiros",
    "artist": "Tomie Ohtake",
    "categoryId": "exposicoes-arte",
@@ -672,6 +702,95 @@
    "verifiedAt": "2026-12-18"
   },
   {
+   "address": "Rua Álvares Penteado, 112, Centro Histórico",
+   "artist": "Antonio Pitanga",
+   "categoryId": "cinema",
+   "city": "São Paulo",
+   "description": "Maior retrospectiva já dedicada a Antonio Pitanga: 37 filmes entre longas, médias e curtas, com sessões comentadas, debates, curso gratuito (27 a 29/01) e lançamento de catálogo. De 06/01 a 05/02/2027, abertura em 06/01 às 16h com Ganga Zumba. Entrada gratuita mediante retirada de ingressos na bilheteria física ou no site do CCBB; classificação indicativa por sessão, consultar a programação.",
+   "endsAt": "2027-02-05T20:00:00-03:00",
+   "id": "ccbb-mostra-pitanga-2027",
+   "online": false,
+   "organizer": "CCBB São Paulo",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Divulgação da Mostra Pitanga / CCBB São Paulo (via imprensa cultural)",
+   "sources": [
+    "Divulgação da Mostra Pitanga / CCBB São Paulo (via imprensa cultural)"
+   ],
+   "startsAt": "2027-01-06T16:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "cinema",
+    "ccbb",
+    "gratuito",
+    "cinema brasileiro",
+    "retrospectiva"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Mostra Pitanga (CCBB São Paulo)",
+   "url": "https://culturadoria.com.br/mostra-pitanga-ocupa-o-ccbb-sao-paulo/",
+   "venue": "CCBB São Paulo",
+   "verifiedAt": "2026-12-25"
+  },
+  {
+   "address": "Av. Dr. Timóteo Penteado, 3143, Vila Galvão",
+   "categoryId": "teatro",
+   "city": "Guarulhos",
+   "description": "Oficinas gratuitas de teatro nas férias da ABT – Academia Brasileira de Teatro, para público a partir de 6 anos, sem limite de idade: infantil (6 a 11 anos) das 14h às 17h e juvenil/adulto (a partir de 12 anos) das 18h às 21h, de 11 a 14/01/2027 na sede da ABT. Inscrições gratuitas e limitadas até 08/01/2027 pelo formulário online da organização. Apresentação de encerramento em 15/01, às 20h, no Teatro Oswaldo Mazoni (Colégio Carbonell).",
+   "endsAt": "2027-01-15T20:00:00-03:00",
+   "id": "guarulhos-abt-teatro-nas-ferias-2027",
+   "online": false,
+   "organizer": "ABT – Academia Brasileira de Teatro",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Guarulhos Cultural / imprensa local (divulgação da ABT)",
+   "sources": [
+    "Guarulhos Cultural / imprensa local (divulgação da ABT)"
+   ],
+   "startsAt": "2027-01-11T14:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "teatro",
+    "guarulhos",
+    "gratuito",
+    "férias",
+    "oficina"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Curso de Teatro nas Férias — ABT (Guarulhos)",
+   "url": "https://guarulhoscultural.com.br/guarulhos-ganha-programacao-gratuita-de-teatro-nas-ferias-para-criancas-jovens-e-adultos/",
+   "venue": "ABT – Academia Brasileira de Teatro (Vila Galvão)",
+   "verifiedAt": "2026-12-25"
+  },
+  {
+   "address": "Avenida Monteiro Lobato, 734, Macedo",
+   "categoryId": "cinema",
+   "city": "Guarulhos",
+   "description": "Sessão gratuita do filme Contando Aviões no Arquivo Histórico Municipal Araci Borges Dias Martins, contemplado pelo Funcultura (Lei Aldir Blanc). Classificação livre, sem inscrição: basta chegar no horário da exibição.",
+   "id": "guarulhos-cine-memoria-ferias-2027-01-12",
+   "online": false,
+   "organizer": "Secretaria de Cultura e Turismo de Guarulhos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Prefeitura de Guarulhos (página oficial)",
+   "sources": [
+    "Prefeitura de Guarulhos (página oficial)"
+   ],
+   "startsAt": "2027-01-12T19:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "cinema",
+    "guarulhos",
+    "gratuito",
+    "férias"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Cine Memória Férias — Contando Aviões (Guarulhos)",
+   "url": "https://www.guarulhos.sp.gov.br/node/35042",
+   "venue": "Arquivo Histórico Municipal Araci Borges Dias Martins",
+   "verifiedAt": "2026-12-25"
+  },
+  {
    "address": "Rua Luiz Silvestri, s/nº, Bom Clima",
    "categoryId": "cinema",
    "city": "Guarulhos",
@@ -727,6 +846,36 @@
    "url": "https://www.faap.br/teatro/peca/encanto-da-amazonia-o-musical/",
    "venue": "Teatro FAAP",
    "verifiedAt": "2026-12-20"
+  },
+  {
+   "address": "Praça Nossa Senhora de Fátima, Jardim Tranquilidade",
+   "categoryId": "festivais",
+   "city": "Guarulhos",
+   "description": "Festival gratuito de música local com 24 grupos musicais e mais de 100 artistas em três dias, realizado pela Associação de Moradores Unidos do Jardim da Tranquilidade e Região. Horário de início não informado na divulgação consultada; programação detalhada no site oficial do festival.",
+   "endsAt": "2027-01-31T23:59:00-03:00",
+   "id": "guarulhos-festival-vitrine-cultural-2027",
+   "online": false,
+   "organizer": "Associação de Moradores Unidos do Jardim da Tranquilidade e Região",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Site oficial do Festival Vitrine Cultural e imprensa local (datas e local)",
+   "sources": [
+    "Site oficial do Festival Vitrine Cultural",
+    "Imprensa local de Guarulhos (24/12/2026)"
+   ],
+   "startsAt": "2027-01-29T00:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "festival",
+    "guarulhos",
+    "gratuito",
+    "música local"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Festival Vitrine Cultural 2027 (Guarulhos)",
+   "url": "https://www.vitrinecultural.com",
+   "venue": "Praça Nossa Senhora de Fátima, Jardim Tranquilidade",
+   "verifiedAt": "2026-12-25"
   },
   {
    "address": "Rua Mesquita, nº 103, Cidade Seródio",
@@ -1388,6 +1537,6 @@
    "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-24T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 24/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-25T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 25/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
