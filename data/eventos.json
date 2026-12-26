@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "address": "Praça da Luz, 2, Bom Retiro",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Primeira exposição institucional de Paulo Pedro Leal (1894–1968), pintor autodidata, com mais de 50 pinturas dos anos 1950 e 1960 sobre guerras e conflitos sociais, rituais de Umbanda e paisagens rurais. Em cartaz de 11/04/2026 a 25/01/2027 no edifício Pina Luz, de quarta a segunda, das 10h às 18h (entrada até 17h); entrada gratuita aos sábados e no segundo domingo do mês. Preço dos demais dias não informado na página oficial consultada.",
+   "endsAt": "2027-01-25T18:00:00-03:00",
+   "id": "pinacoteca-paulo-pedro-leal-2026",
+   "online": false,
+   "organizer": "Pinacoteca de São Paulo",
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Pinacoteca de São Paulo (página oficial da exposição)",
+   "sources": [
+    "Pinacoteca de São Paulo (página oficial da exposição)"
+   ],
+   "startsAt": "2026-04-11T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "pinacoteca",
+    "pintura brasileira"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Paulo Pedro Leal: subúrbio trágico (Pinacoteca)",
+   "url": "https://pinacoteca.org.br/en/programacao/exposicoes/paulo-pedro-leal-2/",
+   "venue": "Pinacoteca de São Paulo — Pina Luz",
+   "verifiedAt": "2026-12-26"
+  },
+  {
    "address": "Avenida Paulista, 1578, Bela Vista",
    "categoryId": "exposicoes-arte",
    "city": "São Paulo",
@@ -87,6 +115,36 @@
    "url": "https://www.pegadica.com.br/sesc-sao-paulo-convida-o-publico-a-explorar-sua-programacao-de-exposicoes-gratuitas-nas-ferias",
    "venue": "Sesc Casa Verde",
    "verifiedAt": "2026-12-24"
+  },
+  {
+   "address": "Av. Pedro Álvares Cabral, s/n, Parque Ibirapuera (acesso pelos portões 2, 3 e 4)",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "39ª edição do Panorama da Arte Brasileira, com curadoria de Diane Lima e 33 artistas de 11 estados, questionando os limites da representação estética. Em cartaz de 12/09/2026 a 10/01/2027, de terça a domingo, das 10h às 18h (última entrada às 17h30). Ingressos R$ 40 (inteira) e R$ 20 (meia), com entrada gratuita aos domingos.",
+   "endsAt": "2027-01-10T18:00:00-03:00",
+   "id": "mam-39-panorama-arte-brasileira-2026",
+   "online": false,
+   "organizer": "MAM — Museu de Arte Moderna de São Paulo",
+   "priceMax": 40,
+   "priceMin": 20,
+   "source": "Eventim (bilheteria oficial do MAM) e MAM São Paulo",
+   "sources": [
+    "Eventim (bilheteria oficial do MAM)",
+    "MAM São Paulo (página de visita)"
+   ],
+   "startsAt": "2026-09-12T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "mam",
+    "arte brasileira",
+    "gratuito aos domingos"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "39º Panorama da Arte Brasileira: Depois que tudo foi dito (MAM)",
+   "url": "https://mam.org.br/visite",
+   "venue": "MAM — Museu de Arte Moderna de São Paulo",
+   "verifiedAt": "2026-12-26"
   },
   {
    "address": "Avenida Europa, 158, Jardim Europa",
@@ -298,63 +356,6 @@
    "url": "https://www.guarulhos.sp.gov.br/artigo/bosque-maia-apresenta-decoracao-iluminada-shows-e-atracoes-gratuitas-para-toda-familia-0",
    "venue": "Bosque Maia",
    "verifiedAt": "2026-12-21"
-  },
-  {
-   "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
-   "categoryId": "astronomia",
-   "city": "São Paulo",
-   "description": "Sessão especial gratuita, apresentação única conduzida pelo astrônomo Marcelo Rubinho; ingressos cortesia pela plataforma oficial dois dias antes. Duração de 40 minutos, classificação livre.",
-   "id": "planetario-ibirapuera-ultimo-ceu-dinossauros-2026-12-18",
-   "online": false,
-   "organizer": "Planetário Ibirapuera / Urbia",
-   "priceMax": 0,
-   "priceMin": 0,
-   "source": "Divulgação Urbia via CFNotícias; ingressos em planetario.ingresse.com",
-   "sources": [
-    "Divulgação Urbia via CFNotícias"
-   ],
-   "startsAt": "2026-12-18T15:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "astronomia",
-    "planetário",
-    "gratuito"
-   ],
-   "ticketStatus": "gratuito",
-   "title": "O Último Céu dos Dinossauros — sessão gratuita (Planetário Ibirapuera)",
-   "url": "https://cfnoticias.com.br/o-que-a-ciencia-explica-sobre-a-estrela-de-belem-planetario-ibirapuera-desvenda-o-misterio-natalino/",
-   "venue": "Planetário Ibirapuera",
-   "verifiedAt": "2026-12-18"
-  },
-  {
-   "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
-   "artist": "Brasil Jazz Sinfônica",
-   "categoryId": "shows",
-   "city": "Guarulhos",
-   "description": "Concerto de big band com repertório dedicado à música brasileira, no Teatro do Sesc Guarulhos.",
-   "id": "sesc-gru-brasil-em-jazz-2026-12-18",
-   "lat": -23.455,
-   "lon": -46.548,
-   "online": false,
-   "organizer": "Sesc Guarulhos",
-   "priceMax": 70,
-   "priceMin": 21,
-   "source": "Jornal Agora Guarulhos (programação do Sesc Guarulhos)",
-   "sources": [
-    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
-   ],
-   "startsAt": "2026-12-18T20:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "jazz",
-    "big band",
-    "sesc"
-   ],
-   "ticketStatus": "a-venda",
-   "title": "Brasil em Jazz — Big Band Brasil Jazz Sinfônica",
-   "url": "https://jornalagoraguarulhos.com.br/2026/12/14/sesc-guarulhos-tem-shows-de-jazz-feira-agroecologica-e-atividades-gratuitas-nesta-semana/",
-   "venue": "Teatro do Sesc Guarulhos",
-   "verifiedAt": "2026-12-17"
   },
   {
    "categoryId": "festivais",
@@ -763,6 +764,36 @@
    "verifiedAt": "2026-12-25"
   },
   {
+   "address": "Rua João Gonçalves, 439, Centro",
+   "categoryId": "teatro",
+   "city": "Guarulhos",
+   "description": "Oficina gratuita de jogos teatrais para participantes a partir de 7 anos, com dinâmicas de expressão corporal, criatividade e imaginação. Turma de 12/01/2027, das 10h às 12h, com 20 vagas; inscrição pelo portal de atividades culturais da Prefeitura de Guarulhos.",
+   "endsAt": "2027-01-12T12:00:00-03:00",
+   "id": "guarulhos-joguinhos-teatrais-2027-01-12",
+   "online": false,
+   "organizer": "Secretaria de Cultura e Turismo de Guarulhos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Prefeitura de Guarulhos (página oficial, 09/12/2026)",
+   "sources": [
+    "Prefeitura de Guarulhos (página oficial, 09/12/2026)"
+   ],
+   "startsAt": "2027-01-12T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "teatro",
+    "guarulhos",
+    "gratuito",
+    "oficina",
+    "férias"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Oficina de Joguinhos Teatrais — Biblioteca Monteiro Lobato (Guarulhos)",
+   "url": "https://www.guarulhos.sp.gov.br/artigo/biblioteca-monteiro-lobato-abre-inscricoes-para-os-primeiros-joguinhos-teatrais-de-2027",
+   "venue": "Biblioteca Monteiro Lobato",
+   "verifiedAt": "2026-12-26"
+  },
+  {
    "address": "Avenida Monteiro Lobato, 734, Macedo",
    "categoryId": "cinema",
    "city": "Guarulhos",
@@ -791,6 +822,34 @@
    "verifiedAt": "2026-12-25"
   },
   {
+   "categoryId": "festivais",
+   "city": "Guarulhos",
+   "description": "Atividade gratuita de férias da Fábrica de Cultura Jaçanã levada a espaço público de Guarulhos, com apresentações circenses, demonstrações artísticas e brincadeiras interativas. Horário de término não informado na divulgação consultada; confirme na unidade antes de sair.",
+   "id": "guarulhos-circuito-da-alegria-lago-dos-patos-2027-01-15",
+   "online": false,
+   "organizer": "Fábrica de Cultura Jaçanã (Instituto Poiesis)",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Imprensa local da Zona Norte sobre a programação oficial das Fábricas de Cultura (dez/2026)",
+   "sources": [
+    "Imprensa local da Zona Norte sobre a programação oficial das Fábricas de Cultura (dez/2026)"
+   ],
+   "startsAt": "2027-01-15T11:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "guarulhos",
+    "gratuito",
+    "férias",
+    "circo",
+    "família"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Circuito da Alegria — Lago dos Patos (Guarulhos)",
+   "url": "https://universozn.com.br/ferias-gratuitas-fabricas-cultura-zona-norte/",
+   "venue": "Lago dos Patos",
+   "verifiedAt": "2026-12-26"
+  },
+  {
    "address": "Rua Luiz Silvestri, s/nº, Bom Clima",
    "categoryId": "cinema",
    "city": "Guarulhos",
@@ -817,6 +876,64 @@
    "url": "https://atividadesculturais.guarulhos.sp.gov.br/",
    "venue": "Biblioteca Gracinda dos Anjos de Sá Domingues",
    "verifiedAt": "2026-12-24"
+  },
+  {
+   "address": "Rua João Gonçalves, 439, Centro",
+   "categoryId": "teatro",
+   "city": "Guarulhos",
+   "description": "Oficina gratuita de jogos teatrais para participantes a partir de 7 anos, com dinâmicas de expressão corporal, criatividade e imaginação. Turma de 19/01/2027, das 15h às 17h, com 20 vagas; inscrição pelo portal de atividades culturais da Prefeitura de Guarulhos.",
+   "endsAt": "2027-01-19T17:00:00-03:00",
+   "id": "guarulhos-joguinhos-teatrais-2027-01-19",
+   "online": false,
+   "organizer": "Secretaria de Cultura e Turismo de Guarulhos",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Prefeitura de Guarulhos (página oficial, 09/12/2026)",
+   "sources": [
+    "Prefeitura de Guarulhos (página oficial, 09/12/2026)"
+   ],
+   "startsAt": "2027-01-19T15:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "teatro",
+    "guarulhos",
+    "gratuito",
+    "oficina",
+    "férias"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Oficina de Joguinhos Teatrais — Biblioteca Monteiro Lobato (Guarulhos)",
+   "url": "https://www.guarulhos.sp.gov.br/artigo/biblioteca-monteiro-lobato-abre-inscricoes-para-os-primeiros-joguinhos-teatrais-de-2027",
+   "venue": "Biblioteca Monteiro Lobato",
+   "verifiedAt": "2026-12-26"
+  },
+  {
+   "categoryId": "festivais",
+   "city": "Guarulhos",
+   "description": "Atividade gratuita de férias da Fábrica de Cultura Jaçanã levada a espaço público de Guarulhos, com apresentações circenses, demonstrações artísticas e brincadeiras interativas. Horário de término não informado na divulgação consultada; confirme na unidade antes de sair.",
+   "id": "guarulhos-circuito-da-alegria-bosque-maia-2027-01-22",
+   "online": false,
+   "organizer": "Fábrica de Cultura Jaçanã (Instituto Poiesis)",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Imprensa local da Zona Norte sobre a programação oficial das Fábricas de Cultura (dez/2026)",
+   "sources": [
+    "Imprensa local da Zona Norte sobre a programação oficial das Fábricas de Cultura (dez/2026)"
+   ],
+   "startsAt": "2027-01-22T11:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "guarulhos",
+    "gratuito",
+    "férias",
+    "circo",
+    "família"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Circuito da Alegria — Parque Bosque Maia (Guarulhos)",
+   "url": "https://universozn.com.br/ferias-gratuitas-fabricas-cultura-zona-norte/",
+   "venue": "Parque Bosque Maia",
+   "verifiedAt": "2026-12-26"
   },
   {
    "address": "Rua Alagoas, 903, Higienópolis",
@@ -904,6 +1021,34 @@
    "url": "https://atividadesculturais.guarulhos.sp.gov.br/",
    "venue": "Biblioteca Cidade Seródio",
    "verifiedAt": "2026-12-24"
+  },
+  {
+   "address": "Av. Francisco Matarazzo, 1705, Água Branca",
+   "artist": "Ney Matogrosso",
+   "categoryId": "shows",
+   "city": "São Paulo",
+   "description": "Estreia da turnê 85 Anos de Ousadia, com realização da 30e e apresentação do Itaú Live. Portões às 15h, show às 19h. Ingressos à venda na Eventim: cadeira superior a partir de R$ 97,50 (meia) e setores até R$ 895 (inteira da cadeira gold), sem contar pacotes VIP.",
+   "id": "ney-matogrosso-sp-2027-01-30",
+   "online": false,
+   "organizer": "30e",
+   "priceMax": 895,
+   "priceMin": 97.5,
+   "source": "Eventim (página oficial de venda)",
+   "sources": [
+    "Eventim (página oficial de venda)"
+   ],
+   "startsAt": "2027-01-30T19:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "show",
+    "mpb",
+    "nacional"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Ney Matogrosso — Tour 85 Anos de Ousadia (São Paulo)",
+   "url": "https://www.eventim.com.br/artist/ney-matogrosso/?affiliate=4PA",
+   "venue": "Nubank Parque",
+   "verifiedAt": "2026-12-26"
   },
   {
    "address": "Av. Senador Teotônio Vilela, 261, Interlagos",
@@ -1537,6 +1682,6 @@
    "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-25T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 25/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-26T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 26/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
