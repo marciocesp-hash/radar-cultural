@@ -29,6 +29,35 @@
    "verifiedAt": "2026-12-26"
   },
   {
+   "address": "Rua Álvares Penteado, 112, Centro Histórico",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "15 obras da artista maranhense Marlene Barros — bordados, crochês, esculturas e instalações sobre corpo feminino, memória e trabalho de cuidado — com curadoria de Betânia Pinheiro. Em cartaz de 26/08/2026 a 25/01/2027, todos os dias exceto terças, das 9h às 20h. Entrada gratuita, com ingresso retirado no site do CCBB ou na bilheteria.",
+   "endsAt": "2027-01-25T20:00:00-03:00",
+   "id": "ccbb-marlene-barros-tecitura-do-feminino-2026",
+   "online": false,
+   "organizer": "CCBB São Paulo",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "CCBB São Paulo (programação oficial)",
+   "sources": [
+    "CCBB São Paulo (programação oficial)"
+   ],
+   "startsAt": "2026-08-26T09:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "bordado",
+    "gratuito",
+    "centro"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Marlene Barros: tecitura do feminino (CCBB)",
+   "url": "https://ccbb.com.br/sao-paulo/programacao/15-anos-lamira/",
+   "venue": "CCBB São Paulo",
+   "verifiedAt": "2026-12-27"
+  },
+  {
    "address": "Avenida Paulista, 1578, Bela Vista",
    "categoryId": "exposicoes-arte",
    "city": "São Paulo",
@@ -211,6 +240,93 @@
    "verifiedAt": "2026-12-22"
   },
   {
+   "address": "Praça da Sé, 111, Centro",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Retrospectiva com cerca de 70 obras do pintor piauiense Francisco Galeno (1956–2025), com curadoria de Paulo Herkenhoff. Em cartaz de 06/11/2026 a 07/02/2027, de terça a domingo, das 9h às 18h. Entrada gratuita.",
+   "endsAt": "2027-02-07T18:00:00-03:00",
+   "id": "caixa-cultural-galeno-misterio-no-simples-2026",
+   "online": false,
+   "organizer": "CAIXA Cultural São Paulo",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "CAIXA Notícias (página oficial)",
+   "sources": [
+    "CAIXA Notícias (página oficial)"
+   ],
+   "startsAt": "2026-11-06T09:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "pintura brasileira",
+    "gratuito",
+    "centro"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Galeno, o mistério no simples (CAIXA Cultural)",
+   "url": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/10-OUTUBRO/CAIXA-Cultural-S%C3%A3o-Paulo-apresenta-mostra-do-pintor-Francisco-Galeno-.aspx",
+   "venue": "CAIXA Cultural São Paulo",
+   "verifiedAt": "2026-12-27"
+  },
+  {
+   "address": "Av. Paulista, 2424, Bela Vista (Galeria 2, 7º andar)",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "187 fotografias em preto e branco de Ara Güler (1928–2018), o 'Olho de Istambul', crônica visual da cidade e de suas transformações na segunda metade do século XX, muitas inéditas no Brasil. Em cartaz de 14/11/2026 a 07/03/2027, de terça a domingo e feriados, das 10h às 20h. Entrada gratuita, sem agendamento.",
+   "endsAt": "2027-03-07T20:00:00-03:00",
+   "id": "ims-paulista-ara-guler-istambul-2026",
+   "online": false,
+   "organizer": "Instituto Moreira Salles",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "IMS (página oficial da exposição)",
+   "sources": [
+    "IMS (página oficial da exposição)"
+   ],
+   "startsAt": "2026-11-14T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "fotografia",
+    "gratuito",
+    "paulista"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Istambul: crônicas de uma cidade — Ara Güler (IMS Paulista)",
+   "url": "https://ims.com.br/2026/11/19/ara-guler-istambul-cronicas-de-uma-cidade-textos-da-exposicao/",
+   "venue": "IMS Paulista",
+   "verifiedAt": "2026-12-27"
+  },
+  {
+   "address": "Av. Paulista, 149, Bela Vista",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "76ª Ocupação Itaú Cultural: percurso não cronológico pelos bastidores de 11 filmes de Hector Babenco, com documentos, fotografias, objetos pessoais e poemas inéditos. Em cartaz de 16/11/2026 a 14/02/2027, terça a sábado das 11h às 20h e domingo/feriado das 11h às 19h. Acesso livre aos espaços expositivos, sem retirada de ingresso.",
+   "endsAt": "2027-02-14T19:00:00-03:00",
+   "id": "itau-cultural-ocupacao-hector-babenco-2026",
+   "online": false,
+   "organizer": "Itaú Cultural",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Itaú Cultural (página oficial)",
+   "sources": [
+    "Itaú Cultural (página oficial)"
+   ],
+   "startsAt": "2026-11-16T19:30:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "cinema",
+    "gratuito",
+    "paulista"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Ocupação Hector Babenco (Itaú Cultural)",
+   "url": "https://www.itaucultural.org.br/secoes/agenda/ocupacao-itau-cultural-homenageia-o-cineasta-hector-babenco",
+   "venue": "Itaú Cultural",
+   "verifiedAt": "2026-12-27"
+  },
+  {
    "address": "Avenida Paulista, 52, Bela Vista",
    "categoryId": "exposicoes-arte",
    "city": "São Paulo",
@@ -269,6 +385,65 @@
    "url": "https://www.institutotomieohtake.org.br/programacao/",
    "venue": "Instituto Tomie Ohtake",
    "verifiedAt": "2026-12-23"
+  },
+  {
+   "address": "Rua Álvares Penteado, 112, Centro Histórico",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Projeto que revela os caminhos de criação de Fause Haten entre moda, teatro e artes visuais, com exposição e residência aberta. Em cartaz de 25/11/2026 a 25/01/2027, todos os dias exceto terças, das 9h às 20h. Entrada gratuita.",
+   "endsAt": "2027-01-25T20:00:00-03:00",
+   "id": "ccbb-residencia-fause-haten-2026",
+   "online": false,
+   "organizer": "CCBB São Paulo",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "CCBB São Paulo (programação oficial)",
+   "sources": [
+    "CCBB São Paulo (programação oficial)"
+   ],
+   "startsAt": "2026-11-25T09:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "moda",
+    "gratuito",
+    "centro"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Residência Fause Haten – Um artista em processo (CCBB)",
+   "url": "https://ccbb.com.br/sao-paulo/programacao/15-anos-lamira/",
+   "venue": "CCBB São Paulo",
+   "verifiedAt": "2026-12-27"
+  },
+  {
+   "address": "Av. Paulista, 2073, Consolação (Conjunto Nacional, 1º andar)",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Experiência imersiva do coletivo suíço Projektil por quatro ecossistemas oceânicos, com projeções, luz e som. Em cartaz até 31/01/2027, de quarta a segunda, das 10h às 22h (fechado às terças). Ingressos a partir de R$ 20 (meia) e R$ 40 (inteira) na Fever, conforme o dia.",
+   "endsAt": "2027-01-31T22:00:00-03:00",
+   "id": "nubank-arte-lab-pixel-zoo-ocean-2026",
+   "online": false,
+   "organizer": "Nubank Arte Lab",
+   "priceMax": 50,
+   "priceMin": 20,
+   "source": "Nubank Arte Lab (site oficial) e Fever",
+   "sources": [
+    "Nubank Arte Lab (site oficial)",
+    "Fever (bilheteria)"
+   ],
+   "startsAt": "2026-11-26T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "imersiva",
+    "oceano",
+    "paulista"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Além do Olhar: Pixel Zoo Ocean (Nubank Arte Lab)",
+   "url": "https://www.nubankartelab.com.br/en",
+   "venue": "Nubank Arte Lab — Conjunto Nacional",
+   "verifiedAt": "2026-12-27"
   },
   {
    "address": "Avenida Paulista, 149, Bela Vista",
@@ -358,6 +533,35 @@
    "verifiedAt": "2026-12-21"
   },
   {
+   "address": "Av. Paulista, 149, Bela Vista",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "77ª Ocupação Itaú Cultural em homenagem a Luiz Gonzaga (1912–1989), com fotografias, documentos, discos, indumentárias e conteúdos audiovisuais sobre o Rei do Baião e suas raízes em Exu (PE). Em cartaz de 16/12/2026 a 11/04/2027, terça a sábado das 11h às 20h e domingo/feriado das 11h às 19h. Acesso livre aos espaços expositivos.",
+   "endsAt": "2027-04-11T19:00:00-03:00",
+   "id": "itau-cultural-ocupacao-luiz-gonzaga-2026",
+   "online": false,
+   "organizer": "Itaú Cultural",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Itaú Cultural (página oficial)",
+   "sources": [
+    "Itaú Cultural (página oficial)"
+   ],
+   "startsAt": "2026-12-16T19:30:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "música brasileira",
+    "gratuito",
+    "paulista"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Ocupação Luiz Gonzaga (Itaú Cultural)",
+   "url": "https://www.itaucultural.org.br/secoes/agenda/o-rei-do-baiao-luiz-gonzaga-e-homenageado-pelo-projeto-ocupacao",
+   "venue": "Itaú Cultural",
+   "verifiedAt": "2026-12-27"
+  },
+  {
    "categoryId": "festivais",
    "city": "São Paulo",
    "description": "Abertura da nova unidade com mais de 80 atividades gratuitas nos dias 19 e 20/12; show de Vanessa da Mata no sábado às 20h, com retirada gratuita de ingressos pela internet a partir das 12h do mesmo dia.",
@@ -386,120 +590,6 @@
    "url": "https://aproveiteacidade.com/sesc-parque-dom-pedro-ii/",
    "venue": "Sesc Parque Dom Pedro II",
    "verifiedAt": "2026-12-17"
-  },
-  {
-   "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
-   "categoryId": "cinema",
-   "city": "Guarulhos",
-   "description": "Sessão de cinema brasileiro combinada a trabalhos manuais, dentro da programação gratuita de sábado do Sesc Guarulhos.",
-   "id": "sesc-gru-cine-croche-betania-2026-12-19",
-   "lat": -23.455,
-   "lon": -46.548,
-   "online": false,
-   "organizer": "Sesc Guarulhos",
-   "priceMax": 0,
-   "priceMin": 0,
-   "source": "Jornal Agora Guarulhos (programação do Sesc Guarulhos)",
-   "sources": [
-    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
-   ],
-   "startsAt": "2026-12-19T11:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "cinema brasileiro",
-    "sesc",
-    "gratuito"
-   ],
-   "ticketStatus": "gratuito",
-   "title": "Cine Crochê: Betânia (dir. Marcelo Botta)",
-   "url": "https://jornalagoraguarulhos.com.br/2026/12/14/sesc-guarulhos-tem-shows-de-jazz-feira-agroecologica-e-atividades-gratuitas-nesta-semana/",
-   "venue": "Sesc Guarulhos",
-   "verifiedAt": "2026-12-17"
-  },
-  {
-   "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
-   "categoryId": "astronomia",
-   "city": "São Paulo",
-   "description": "Sessão especial de Natal ao vivo com o astrônomo Marcelo Rubinho sobre a hipótese astronômica da Estrela de Belém. Duração de 40 minutos, classificação livre.",
-   "id": "planetario-ibirapuera-estrela-de-belem-2026-12-19",
-   "online": false,
-   "organizer": "Planetário Ibirapuera / Urbia",
-   "priceMax": 36,
-   "priceMin": 18,
-   "source": "Planetário Ibirapuera (página oficial de ingressos) + divulgação Urbia",
-   "sources": [
-    "Planetário Ibirapuera (planetario.ingresse.com)"
-   ],
-   "startsAt": "2026-12-19T15:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "astronomia",
-    "planetário",
-    "natal"
-   ],
-   "ticketStatus": "a-venda",
-   "title": "A Estrela de Belém — sessão especial ao vivo (Planetário Ibirapuera)",
-   "url": "https://planetario.ingresse.com/estrela-de-belem/",
-   "venue": "Planetário Ibirapuera",
-   "verifiedAt": "2026-12-18"
-  },
-  {
-   "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
-   "artist": "Brasil Jazz Sinfônica",
-   "categoryId": "shows",
-   "city": "Guarulhos",
-   "description": "Clássicos do rock em arranjos para cordas, no Teatro do Sesc Guarulhos.",
-   "id": "sesc-gru-cordas-no-rock-2026-12-19",
-   "lat": -23.455,
-   "lon": -46.548,
-   "online": false,
-   "organizer": "Sesc Guarulhos",
-   "priceMax": 70,
-   "priceMin": 21,
-   "source": "Jornal Agora Guarulhos (programação do Sesc Guarulhos)",
-   "sources": [
-    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
-   ],
-   "startsAt": "2026-12-19T20:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "rock",
-    "orquestra",
-    "sesc"
-   ],
-   "ticketStatus": "a-venda",
-   "title": "Cordas no Rock — Cordas Brasil Jazz Sinfônica",
-   "url": "https://jornalagoraguarulhos.com.br/2026/12/14/sesc-guarulhos-tem-shows-de-jazz-feira-agroecologica-e-atividades-gratuitas-nesta-semana/",
-   "venue": "Teatro do Sesc Guarulhos",
-   "verifiedAt": "2026-12-17"
-  },
-  {
-   "address": "Avenida Monteiro Lobato, 734, Macedo",
-   "categoryId": "shows",
-   "city": "Guarulhos",
-   "description": "Obra para coro infantojuvenil, orquestra e narração criada para os 65 anos do Conservatório Municipal de Artes de Guarulhos, em homenagem aos povos originários. Entrada gratuita (600 ingressos, retirada 1 hora antes; entrada solidária com 1 kg de alimento não perecível). Classificação livre.",
-   "id": "guarulhos-cantata-dos-kurumins-2026-12-19",
-   "online": false,
-   "organizer": "Secretaria de Cultura e Turismo de Guarulhos",
-   "priceMax": 0,
-   "priceMin": 0,
-   "source": "Guarulhos Cultural / divulgação da Secretaria de Cultura e Turismo de Guarulhos",
-   "sources": [
-    "Guarulhos Cultural"
-   ],
-   "startsAt": "2026-12-19T20:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "concerto",
-    "coro",
-    "gratuito",
-    "guarulhos"
-   ],
-   "ticketStatus": "gratuito",
-   "title": "A Cantata dos Kurumins (Teatro Adamastor)",
-   "url": "https://guarulhoscultural.com.br/cantata-dos-kurumins-fecha-a-temporada-musical-de-guarulhos-com-homenagem-aos-povos-originarios/",
-   "venue": "Teatro Adamastor",
-   "verifiedAt": "2026-12-18"
   },
   {
    "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
@@ -1682,6 +1772,6 @@
    "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-26T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 26/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-27T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 27/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
