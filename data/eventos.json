@@ -29,6 +29,64 @@
    "verifiedAt": "2026-12-26"
   },
   {
+   "artist": "Beatriz Milhazes",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "27 gravuras de Beatriz Milhazes produzidas entre 1996 e 2019 em colaboração com o Durham Press (EUA) — conjunto que só a Pinacoteca possui no mundo. Em cartaz de 16/05/2026 a 14/03/2027 na Pina Estação (2º andar), quarta a segunda, das 10h às 18h (entrada até 17h); gratuito aos sábados e no segundo domingo do mês. Preço dos demais dias não informado na página oficial consultada.",
+   "endsAt": "2027-03-14T18:00:00-03:00",
+   "id": "pinacoteca-beatriz-milhazes-gravuras-2026",
+   "online": false,
+   "organizer": "Pinacoteca de São Paulo",
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Pinacoteca de São Paulo (página oficial da exposição)",
+   "sources": [
+    "Pinacoteca de São Paulo (página oficial da exposição)"
+   ],
+   "startsAt": "2026-05-16T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "pinacoteca",
+    "gravura"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Beatriz Milhazes: gravuras da coleção da Pinacoteca (Pina Estação)",
+   "url": "https://pinacoteca.org.br/en/programacao/exposicoes/beatriz-milhazes/",
+   "venue": "Pinacoteca de São Paulo — Pina Estação",
+   "verifiedAt": "2026-12-28"
+  },
+  {
+   "address": "Rua dos Patriotas, 100, Ipiranga",
+   "categoryId": "museus",
+   "city": "São Paulo",
+   "description": "Exposição temporária gratuita (somente esta mostra; as de longa duração têm ingresso próprio) sobre os diferentes grupos sociais que ocuparam e transformaram o bairro da Liberdade — presença negra, imigrantes e disputas de memória. Em cartaz de 07/07/2026 a 31/01/2027, de terça a domingo, das 10h às 17h (última entrada às 16h), na sala de exposições temporárias (Piso Jardim). Em janeiro, visitas mediadas gratuitas às terças e quintas, às 14h30 (20 vagas, senhas às 14h20) e programação de férias de 09 a 31/01/2027.",
+   "endsAt": "2027-01-31T17:00:00-03:00",
+   "id": "museu-ipiranga-liberdade-bairro-plural-2026",
+   "online": false,
+   "organizer": "Museu do Ipiranga (Museu Paulista da USP)",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Museu do Ipiranga (programação oficial de férias, jan/2027)",
+   "sources": [
+    "Museu do Ipiranga (programação oficial de férias, jan/2027)"
+   ],
+   "startsAt": "2026-07-07T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "museu",
+    "gratuito",
+    "história",
+    "liberdade"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Liberdade: bairro plural (Museu do Ipiranga)",
+   "url": "https://museudoipiranga.org.br/ferias-no-museu-do-ipiranga-janeiro-de-2027/",
+   "venue": "Museu do Ipiranga",
+   "verifiedAt": "2026-12-28"
+  },
+  {
    "address": "Rua Álvares Penteado, 112, Centro Histórico",
    "categoryId": "exposicoes-arte",
    "city": "São Paulo",
@@ -66,8 +124,8 @@
    "id": "masp-historias-latino-americanas-2026",
    "online": false,
    "organizer": "MASP",
-   "priceMax": 85,
-   "priceMin": 42,
+   "priceMax": 75,
+   "priceMin": 37,
    "source": "MASP (programação oficial 2026)",
    "sources": [
     "MASP (programação oficial 2026)"
@@ -83,7 +141,7 @@
    "title": "Histórias latino-americanas (MASP)",
    "url": "https://masp.org.br/programacao-anual-2026",
    "venue": "MASP — Edifício Pietro Maria Bardi",
-   "verifiedAt": "2026-12-23"
+   "verifiedAt": "2026-12-28"
   },
   {
    "address": "Praça da Luz, 2, Bom Retiro",
@@ -114,6 +172,36 @@
    "url": "https://pinacoteca.org.br/en/programacao/exposicoes/ismael-nery-armadilha-moderna/",
    "venue": "Pinacoteca de São Paulo — Pina Luz",
    "verifiedAt": "2026-12-23"
+  },
+  {
+   "address": "Praça da Luz, 2, Bom Retiro",
+   "artist": "Luana Vitra",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Instalação inédita de Luana Vitra concebida para o Octógono da Pina Luz, a partir das terras raras e das continuidades entre extrativismo, colonialismo e formas de vida — ferro, terra, chumbo e facões artesanais. Em cartaz de 05/09/2026 a 07/03/2027, quarta a segunda, das 10h às 18h (entrada até 17h); gratuito aos sábados e no segundo domingo do mês. Preço dos demais dias não informado na página oficial consultada.",
+   "endsAt": "2027-03-07T18:00:00-03:00",
+   "id": "pinacoteca-luana-vitra-bandeira-branca-2026",
+   "online": false,
+   "organizer": "Pinacoteca de São Paulo",
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Pinacoteca de São Paulo (página oficial da exposição)",
+   "sources": [
+    "Pinacoteca de São Paulo (página oficial da exposição)"
+   ],
+   "startsAt": "2026-09-05T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "pinacoteca",
+    "instalação",
+    "arte contemporânea"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Luana Vitra: Bandeira Branca (Pinacoteca)",
+   "url": "https://pinacoteca.org.br/en/programacao/exposicoes/luana-vitra-bandeira-branca/",
+   "venue": "Pinacoteca de São Paulo — Pina Luz (Octógono)",
+   "verifiedAt": "2026-12-28"
   },
   {
    "address": "Av. Casa Verde, 327, Jardim São Bento",
@@ -176,6 +264,37 @@
    "verifiedAt": "2026-12-26"
   },
   {
+   "address": "Avenida Paulista, 2424, Bela Vista",
+   "artist": "Fernando Lemos",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Retrospectiva do centenário do artista luso-brasileiro Fernando Lemos (1926–2019), com cerca de 400 objetos — fotografias, desenhos, poesia, design gráfico e moda — de sete décadas de produção, com recursos de acessibilidade (audiodescrições e leituras de textos). Em cartaz de 19/09/2026 a 07/02/2027, de terça a domingo e feriados, das 10h às 20h (última admissão 30 min antes). Entrada gratuita. Classificação indicativa 14 anos.",
+   "endsAt": "2027-02-07T20:00:00-03:00",
+   "id": "ims-paulista-fernando-lemos-2026",
+   "online": false,
+   "organizer": "Instituto Moreira Salles",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "IMS (página oficial da exposição)",
+   "sources": [
+    "IMS (página oficial da exposição)"
+   ],
+   "startsAt": "2026-09-19T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "fotografia",
+    "gratuito",
+    "paulista",
+    "acessibilidade"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Quanto mais desejo, mais invento o que vejo — Fernando Lemos (IMS Paulista)",
+   "url": "https://ims.com.br/exposicao/fernando-lemos/",
+   "venue": "IMS Paulista",
+   "verifiedAt": "2026-12-28"
+  },
+  {
    "address": "Avenida Europa, 158, Jardim Europa",
    "artist": "Marília Mendonça",
    "categoryId": "exposicoes-arte",
@@ -205,6 +324,66 @@
    "url": "https://www.agenciasp.sp.gov.br/cultura/mis-exposicao-marilia-mendonca/",
    "venue": "MIS — Museu da Imagem e do Som",
    "verifiedAt": "2026-12-23"
+  },
+  {
+   "address": "Avenida Paulista, 1578, Bela Vista",
+   "artist": "Rosa Elena Curruchich",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Primeira retrospectiva no Brasil da pintora autodidata indígena maia kaqchikel Rosa Elena Curruchich (1958–2005), com mais de 80 obras sobre a vida cotidiana e as cerimônias de Comalapa (Guatemala). Em cartaz de 30/10/2026 a 04/04/2027 no Edifício Lina Bo Bardi. Ingresso do museu: R$ 75 (inteira) e R$ 37 (meia), agendamento online obrigatório; gratuito às terças e às sextas a partir das 18h. Pessoas com deficiência e um acompanhante não pagam.",
+   "endsAt": "2027-04-04T18:00:00-03:00",
+   "id": "masp-rosa-elena-curruchich-2026",
+   "online": false,
+   "organizer": "MASP",
+   "priceMax": 75,
+   "priceMin": 37,
+   "source": "MASP (programação oficial 2026)",
+   "sources": [
+    "MASP (programação oficial 2026)"
+   ],
+   "startsAt": "2026-10-30T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "masp",
+    "pintura",
+    "arte latino-americana"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Rosa Elena Curruchich: crônicas de Comalapa (MASP)",
+   "url": "https://masp.org.br/programacao-anual-2026",
+   "venue": "MASP — Edifício Lina Bo Bardi",
+   "verifiedAt": "2026-12-28"
+  },
+  {
+   "address": "Avenida Paulista, 1578, Bela Vista",
+   "artist": "Pablo Delano",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Instalação do artista porto-riquenho Pablo Delano (1954) que examina as estruturas coloniais de Porto Rico, da dominação espanhola à americana, com objetos, fotografias, jornais e filmes. Em cartaz de 30/10/2026 a 31/01/2027 no Edifício Lina Bo Bardi. Ingresso do museu: R$ 75 (inteira) e R$ 37 (meia), agendamento online obrigatório; gratuito às terças e às sextas a partir das 18h. Pessoas com deficiência e um acompanhante não pagam.",
+   "endsAt": "2027-01-31T18:00:00-03:00",
+   "id": "masp-pablo-delano-museu-antiga-colonia-2026",
+   "online": false,
+   "organizer": "MASP",
+   "priceMax": 75,
+   "priceMin": 37,
+   "source": "MASP (programação oficial 2026)",
+   "sources": [
+    "MASP (programação oficial 2026)"
+   ],
+   "startsAt": "2026-10-30T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "masp",
+    "instalação",
+    "arte latino-americana"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Pablo Delano: Museu da Antiga Colônia (MASP)",
+   "url": "https://masp.org.br/programacao-anual-2026",
+   "venue": "MASP — Edifício Lina Bo Bardi",
+   "verifiedAt": "2026-12-28"
   },
   {
    "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
@@ -446,6 +625,36 @@
    "verifiedAt": "2026-12-27"
   },
   {
+   "address": "Avenida Paulista, 1578, Bela Vista",
+   "artist": "Jesús Soto",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Retrospectiva do venezuelano Jesús Soto (1923–2005), nome central da arte cinética, com produção do início dos anos 1950 ao fim dos anos 1980 — incluindo os Penetráveis interativos. Em cartaz de 27/11/2026 a 04/04/2027 no Edifício Lina Bo Bardi. Ingresso do museu: R$ 75 (inteira) e R$ 37 (meia), agendamento online obrigatório; gratuito às terças e às sextas a partir das 18h. Pessoas com deficiência e um acompanhante não pagam.",
+   "endsAt": "2027-04-04T18:00:00-03:00",
+   "id": "masp-jesus-soto-2026",
+   "online": false,
+   "organizer": "MASP",
+   "priceMax": 75,
+   "priceMin": 37,
+   "source": "MASP (programação oficial 2026)",
+   "sources": [
+    "MASP (programação oficial 2026)"
+   ],
+   "startsAt": "2026-11-27T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "masp",
+    "arte cinética",
+    "arte latino-americana"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Jesús Soto (MASP)",
+   "url": "https://masp.org.br/programacao-anual-2026",
+   "venue": "MASP — Edifício Lina Bo Bardi",
+   "verifiedAt": "2026-12-28"
+  },
+  {
    "address": "Avenida Paulista, 149, Bela Vista",
    "categoryId": "exposicoes-arte",
    "city": "São Paulo",
@@ -560,154 +769,6 @@
    "url": "https://www.itaucultural.org.br/secoes/agenda/o-rei-do-baiao-luiz-gonzaga-e-homenageado-pelo-projeto-ocupacao",
    "venue": "Itaú Cultural",
    "verifiedAt": "2026-12-27"
-  },
-  {
-   "categoryId": "festivais",
-   "city": "São Paulo",
-   "description": "Abertura da nova unidade com mais de 80 atividades gratuitas nos dias 19 e 20/12; show de Vanessa da Mata no sábado às 20h, com retirada gratuita de ingressos pela internet a partir das 12h do mesmo dia.",
-   "endsAt": "2026-12-20T18:00:00-03:00",
-   "id": "sesc-pq-dom-pedro-inauguracao-2026-12-19",
-   "lat": -23.544,
-   "lon": -46.629,
-   "online": false,
-   "organizer": "Sesc São Paulo",
-   "priceMax": 0,
-   "priceMin": 0,
-   "source": "Aproveite a Cidade / divulgação Sesc SP",
-   "sources": [
-    "Aproveite a Cidade / divulgação Sesc SP"
-   ],
-   "startsAt": "2026-12-19T09:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "sesc",
-    "inauguração",
-    "gratuito",
-    "vanessa da mata"
-   ],
-   "ticketStatus": "gratuito",
-   "title": "Inauguração do Sesc Parque Dom Pedro II (programação gratuita)",
-   "url": "https://aproveiteacidade.com/sesc-parque-dom-pedro-ii/",
-   "venue": "Sesc Parque Dom Pedro II",
-   "verifiedAt": "2026-12-17"
-  },
-  {
-   "address": "Rua Guilherme Lino dos Santos, 1.200, Jardim Flor do Campo",
-   "categoryId": "exposicoes-cientificas",
-   "city": "Guarulhos",
-   "description": "Produtores e iniciativas de agroecologia, produção sustentável e consumo consciente na Praça de Convivência.",
-   "endsAt": "2026-12-20T17:00:00-03:00",
-   "id": "sesc-gru-mostra-agroecologica-2026-12-20",
-   "lat": -23.455,
-   "lon": -46.548,
-   "online": false,
-   "organizer": "Sesc Guarulhos",
-   "priceMax": 0,
-   "priceMin": 0,
-   "source": "Jornal Agora Guarulhos (programação do Sesc Guarulhos)",
-   "sources": [
-    "Jornal Agora Guarulhos (programação do Sesc Guarulhos)"
-   ],
-   "startsAt": "2026-12-20T11:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "sustentabilidade",
-    "feira",
-    "sesc",
-    "gratuito"
-   ],
-   "ticketStatus": "gratuito",
-   "title": "Mostra Agroecológica de Sustentabilidade",
-   "url": "https://jornalagoraguarulhos.com.br/2026/12/14/sesc-guarulhos-tem-shows-de-jazz-feira-agroecologica-e-atividades-gratuitas-nesta-semana/",
-   "venue": "Sesc Guarulhos — Praça de Convivência",
-   "verifiedAt": "2026-12-17"
-  },
-  {
-   "address": "Rua Jacutinga, nº 432, Parque Jurema",
-   "artist": "Nuwance",
-   "categoryId": "shows",
-   "city": "Guarulhos",
-   "description": "Edição gratuita do Movimento Cultural na Arena Jurema, das 12h às 18h, com Nuwance às 17h, artistas locais, oficinas, circo, teatro, cinema e recreação infantil. Classificação livre, sem inscrição.",
-   "endsAt": "2026-12-20T18:00:00-03:00",
-   "id": "guarulhos-movimento-cultural-nuwance-2026-12-20",
-   "online": false,
-   "organizer": "PNAB - Política Nacional Aldir Blanc, com apoio da Secretaria de Cultura e Turismo de Guarulhos",
-   "priceMax": 0,
-   "priceMin": 0,
-   "source": "Guarulhos Digital (divulgação do Movimento Cultural)",
-   "sources": [
-    "Guarulhos Digital (divulgação do Movimento Cultural)"
-   ],
-   "startsAt": "2026-12-20T12:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "gratuito",
-    "guarulhos",
-    "pagode",
-    "cultura popular"
-   ],
-   "ticketStatus": "gratuito",
-   "title": "Movimento Cultural — Nuwance (Arena Jurema, Guarulhos)",
-   "url": "https://www.guarulhosdigital.com.br/noticia/guarulhos/movimento-cultural-leva-programacao-gratuita-a-dois-bairros-de-guarulhos-e-valoriza-artistas-locais",
-   "venue": "Arena Jurema (Campo do Jurema)",
-   "verifiedAt": "2026-12-20"
-  },
-  {
-   "address": "Rua Joaquim Távora, 605 – Vila Mariana",
-   "categoryId": "veganos",
-   "city": "São Paulo",
-   "description": "Feira de gastronomia e produtos veganos, moda, cosméticos e arrecadação de ração e tampinhas. Entrada gratuita; consumo à parte. Anúncio em agenda cultural; não houve confirmação direta com o organizador.",
-   "endsAt": "2026-12-20T19:00:00-03:00",
-   "id": "encontrovegano-feira-natal-2026-12-20",
-   "online": false,
-   "organizer": "Encontro Vegano JMA",
-   "priceMax": 0,
-   "priceMin": 0,
-   "source": "Viva a Cidade News (agenda cultural)",
-   "sources": [
-    "Viva a Cidade News (agenda cultural)"
-   ],
-   "startsAt": "2026-12-20T12:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "vegano",
-    "feira vegana",
-    "veganismo",
-    "Encontro Vegano",
-    "gratuito"
-   ],
-   "ticketStatus": "gratuito",
-   "title": "Feira Vegana de Natal — Encontro Vegano",
-   "url": "https://vivaacidadenews.com.br/events/feira-vegana-de-natal-vila-mariana/",
-   "venue": "Vila Mariana",
-   "verifiedAt": "2026-12-20"
-  },
-  {
-   "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
-   "categoryId": "astronomia",
-   "city": "São Paulo",
-   "description": "Sessão especial de Natal ao vivo com o astrônomo Marcelo Rubinho sobre a hipótese astronômica da Estrela de Belém. Duração de 40 minutos, classificação livre.",
-   "id": "planetario-ibirapuera-estrela-de-belem-2026-12-20",
-   "online": false,
-   "organizer": "Planetário Ibirapuera / Urbia",
-   "priceMax": 36,
-   "priceMin": 18,
-   "source": "Planetário Ibirapuera (página oficial de ingressos) + divulgação Urbia",
-   "sources": [
-    "Planetário Ibirapuera (planetario.ingresse.com)"
-   ],
-   "startsAt": "2026-12-20T15:00:00-03:00",
-   "status": "anunciado",
-   "tags": [
-    "astronomia",
-    "planetário",
-    "natal"
-   ],
-   "ticketStatus": "a-venda",
-   "title": "A Estrela de Belém — sessão especial ao vivo (Planetário Ibirapuera)",
-   "url": "https://planetario.ingresse.com/estrela-de-belem/",
-   "venue": "Planetário Ibirapuera",
-   "verifiedAt": "2026-12-18"
   },
   {
    "address": "Av. Pedro Álvares Cabral, s/n, Vila Mariana (próximo ao Portão 10)",
@@ -1139,6 +1200,35 @@
    "url": "https://www.eventim.com.br/artist/ney-matogrosso/?affiliate=4PA",
    "venue": "Nubank Parque",
    "verifiedAt": "2026-12-26"
+  },
+  {
+   "categoryId": "palestras",
+   "city": "Guarulhos",
+   "description": "1ª edição (Janeiro Branco) de encontro gratuito de saúde mental, saúde física, movimento, bem-estar e cultura no Parque Bosque Maia, idealizado pela psicóloga Fabiana Frade, com arenas temáticas (Saúde Mental, Saúde Física, Movimento, Bem-Estar, Cultura e Estudantes). Inscrições gratuitas por arena no Sympla (cadastro individual por participante); programação detalhada ainda a divulgar. Corrida/caminhada têm inscrição separada.",
+   "endsAt": "2027-01-31T15:00:00-03:00",
+   "id": "sinapse-saude-movimento-cultura-guarulhos-2027",
+   "online": false,
+   "organizer": "SINAPSE — Saúde, Movimento e Cultura",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "Sympla (página oficial de inscrições)",
+   "sources": [
+    "Sympla (página oficial de inscrições)"
+   ],
+   "startsAt": "2027-01-31T09:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "gratuito",
+    "guarulhos",
+    "saúde mental",
+    "bem-estar",
+    "cultura"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "SINAPSE — Saúde, Movimento e Cultura (Bosque Maia, Guarulhos)",
+   "url": "https://www.sympla.com.br/evento/lgc/3639972",
+   "venue": "Parque Bosque Maia",
+   "verifiedAt": "2026-12-28"
   },
   {
    "address": "Av. Senador Teotônio Vilela, 261, Interlagos",
@@ -1772,6 +1862,6 @@
    "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-27T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 27/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-28T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 28/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
