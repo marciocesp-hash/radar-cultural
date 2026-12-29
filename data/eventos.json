@@ -326,6 +326,36 @@
    "verifiedAt": "2026-12-23"
   },
   {
+   "address": "Avenida Tiradentes, 273, Luz",
+   "artist": "Nam June Paik, Charlotte Moorman e Vivian Caccuri",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Primeira parte da Hyundai Translocal Series na Pina Contemporânea: Nam June Paik (1932–2006), pai da videoarte, em diálogo com Charlotte Moorman e Vivian Caccuri, com destaque para TV Cello (1971). Em cartaz de 17/10/2026 a 18/04/2027, quarta a segunda, das 10h às 18h (entrada até 17h); gratuito aos sábados e no segundo domingo do mês. Preço dos demais dias não informado na página oficial consultada. Classificação 12 anos; obras audiovisuais com estímulos sonoros e visuais.",
+   "endsAt": "2027-04-18T18:00:00-03:00",
+   "id": "pinacoteca-via-satelite-nam-june-paik-parte-1-2026",
+   "online": false,
+   "organizer": "Pinacoteca de São Paulo",
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Pinacoteca de São Paulo (página oficial da exposição)",
+   "sources": [
+    "Pinacoteca de São Paulo (página oficial da exposição)"
+   ],
+   "startsAt": "2026-10-17T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "pinacoteca",
+    "videoarte",
+    "nam june paik"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Via Satélite – Diálogos com Nam June Paik: Charlotte Moorman e Vivian Caccuri (Pinacoteca)",
+   "url": "https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/",
+   "venue": "Pinacoteca de São Paulo — Pina Contemporânea (Grande Galeria, térreo)",
+   "verifiedAt": "2026-12-29"
+  },
+  {
    "address": "Avenida Paulista, 1578, Bela Vista",
    "artist": "Rosa Elena Curruchich",
    "categoryId": "exposicoes-arte",
@@ -446,6 +476,35 @@
    "url": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/10-OUTUBRO/CAIXA-Cultural-S%C3%A3o-Paulo-apresenta-mostra-do-pintor-Francisco-Galeno-.aspx",
    "venue": "CAIXA Cultural São Paulo",
    "verifiedAt": "2026-12-27"
+  },
+  {
+   "address": "Largo General Osório, 66, Santa Ifigênia",
+   "artist": "Sara Ramo",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Maior exposição de Sara Ramo no Brasil, com cerca de 90 obras — vídeos, pinturas, instalações, fotografias, objetos tridimensionais e colagens — a partir de objetos perdidos, quebrados ou descartados. Em cartaz de 07/11/2026 a 09/05/2027 na Pina Estação (4º andar), quarta a segunda, das 10h às 18h (entrada até 17h); gratuito aos sábados e no segundo domingo do mês. Preço dos demais dias não informado na página oficial consultada.",
+   "endsAt": "2027-05-09T18:00:00-03:00",
+   "id": "pinacoteca-sara-ramo-furia-restos-vivos-2026",
+   "online": false,
+   "organizer": "Pinacoteca de São Paulo",
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Pinacoteca de São Paulo (página oficial da exposição)",
+   "sources": [
+    "Pinacoteca de São Paulo (página oficial da exposição)"
+   ],
+   "startsAt": "2026-11-07T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "pinacoteca",
+    "arte contemporânea"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Sara Ramo: a fúria dos restos vivos (Pinacoteca)",
+   "url": "https://pinacoteca.org.br/ar/programacao/exposicoes/sara-ramo/",
+   "venue": "Pinacoteca de São Paulo — Pina Estação (4º andar)",
+   "verifiedAt": "2026-12-29"
   },
   {
    "address": "Av. Paulista, 2424, Bela Vista (Galeria 2, 7º andar)",
@@ -653,6 +712,66 @@
    "url": "https://masp.org.br/programacao-anual-2026",
    "venue": "MASP — Edifício Lina Bo Bardi",
    "verifiedAt": "2026-12-28"
+  },
+  {
+   "address": "Avenida Tiradentes, 273, Luz",
+   "artist": "Nam June Paik, biarritzzz, Christine Sun Kim, Jane Jin Kaisen e Vivian Caccuri",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Segunda parte da Hyundai Translocal Series na Pina Contemporânea (Grande Galeria, subsolo): Nam June Paik em diálogo com biarritzzz, Christine Sun Kim, Jane Jin Kaisen e Vivian Caccuri, com TV Garden (1974–2002) entre os destaques. Em cartaz de 28/11/2026 a 18/04/2027, quarta a segunda, das 10h às 18h (entrada até 17h); gratuito aos sábados e no segundo domingo do mês. Preço dos demais dias não informado na página oficial consultada. Classificação livre.",
+   "endsAt": "2027-04-18T18:00:00-03:00",
+   "id": "pinacoteca-via-satelite-nam-june-paik-parte-2-2026",
+   "online": false,
+   "organizer": "Pinacoteca de São Paulo",
+   "priceMax": null,
+   "priceMin": null,
+   "source": "Pinacoteca de São Paulo (página oficial da exposição)",
+   "sources": [
+    "Pinacoteca de São Paulo (página oficial da exposição)"
+   ],
+   "startsAt": "2026-11-28T10:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "pinacoteca",
+    "videoarte",
+    "nam june paik"
+   ],
+   "ticketStatus": "a-venda",
+   "title": "Via Satélite – Diálogos com Nam June Paik: biarritzzz, Christine Sun Kim, Jane Jin Kaisen e Vivian Caccuri (Pinacoteca)",
+   "url": "https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/",
+   "venue": "Pinacoteca de São Paulo — Pina Contemporânea (Grande Galeria, subsolo)",
+   "verifiedAt": "2026-12-29"
+  },
+  {
+   "address": "Avenida Europa, 158, Jardim Europa",
+   "artist": "Josias Teófilo",
+   "categoryId": "exposicoes-arte",
+   "city": "São Paulo",
+   "description": "Sexta exposição do programa Nova Fotografia 2026 do MIS: fotografias de Josias Teófilo produzidas entre 2010 e hoje, em formatos digitais e analógicos — Recife, arquitetura barroca, religiosidade católica e espaço urbano. Em cartaz de 01/12/2026 a 31/01/2027; visitação terça a sexta, 10h às 19h, sábado até 20h e domingo/feriado até 18h. Entrada gratuita, classificação livre.",
+   "endsAt": "2027-01-31T18:00:00-03:00",
+   "id": "mis-tudo-que-paira-nova-fotografia-2026",
+   "online": false,
+   "organizer": "MIS — Museu da Imagem e do Som",
+   "priceMax": 0,
+   "priceMin": 0,
+   "source": "MIS (página oficial da exposição)",
+   "sources": [
+    "MIS (página oficial da exposição)"
+   ],
+   "startsAt": "2026-12-01T19:00:00-03:00",
+   "status": "confirmado",
+   "tags": [
+    "exposição",
+    "fotografia",
+    "gratuito",
+    "mis"
+   ],
+   "ticketStatus": "gratuito",
+   "title": "Tudo que paira | Nova Fotografia 2026 (MIS)",
+   "url": "https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/",
+   "venue": "MIS — Museu da Imagem e do Som",
+   "verifiedAt": "2026-12-29"
   },
   {
    "address": "Avenida Paulista, 149, Bela Vista",
@@ -1862,6 +1981,6 @@
    "verifiedAt": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-28T09:00:00-03:00",
- "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 28/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
+ "generatedAt": "2026-12-29T09:00:00-03:00",
+ "note": "Eventos reais coletados por curadoria e conferidos nas fontes indicadas em cada registro (última curadoria em 29/12/2026). Preços e disponibilidade mudam: confira sempre o link oficial antes de comprar. Campos ausentes significam 'não informado pela fonte', nunca estimativa."
 }
